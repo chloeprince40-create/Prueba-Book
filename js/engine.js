@@ -74,6 +74,13 @@
   /* ---------- chapitre ---------- */
   function chapterIndex(id) { return CHAPTERS.findIndex((c) => c.id === id); }
 
+  // saut vers une étiquette à l'intérieur du chapitre courant
+  function labelIndex(name) {
+    const c = CHAPTERS[S.ch];
+    if (!c) return -1;
+    return c.nodes.findIndex((n) => n && n[0] === 'label' && n[1] === name);
+  }
+
   function startChapter(i, node = 0) {
     if (i < 0 || i >= CHAPTERS.length) return;
     S.ch = i; S.node = node; S.running = true;
@@ -190,6 +197,13 @@
       if (k === 'warm') { $('#vignette').classList.toggle('warm', !!n[1]); S.node++; continue; }
       if (k === 'flag') { S.flags[n[1]] = (S.flags[n[1]] || 0) + (n[2] || 1); S.node++; continue; }
       if (k === 'pov') { setPov(n[1]); S.node++; continue; }
+      if (k === 'label') { S.node++; continue; }
+      if (k === 'goto') { const i = labelIndex(n[1]); S.node = i >= 0 ? i + 1 : S.node + 1; continue; }
+      if (k === 'if') {
+        if ((S.flags[n[1]] || 0) >= (n[2] || 1)) { const i = labelIndex(n[3]); S.node = i >= 0 ? i + 1 : S.node + 1; }
+        else S.node++;
+        continue;
+      }
       if (k === 'jump') { const i = chapterIndex(n[1]); startChapter(i, 0); return; }
       if (k === 'end') { showEnding(n[1]); return; }
       if (k === 'choice') { S.node++; renderChoices(n[1]); return; }
@@ -256,6 +270,7 @@
         if (c.log) S.log.push({ who: '→', txt: c.t });
         if (c.end) return showEnding(c.end);
         if (c.go) { const i = chapterIndex(c.go); return startChapter(i, c.goNode || 0); }
+        if (c.to) { const i = labelIndex(c.to); if (i >= 0) { S.node = i + 1; run(); return; } }
         run();
       };
       box.appendChild(b);
@@ -389,10 +404,20 @@
   }
 
   /* ---------- entrées ---------- */
+  function setHud(open) {
+    const h = $('#hud');
+    const t = $('#hud-toggle');
+    if (!h) return;
+    h.classList.toggle('open', open);
+    if (t) t.classList.toggle('open', open);
+  }
+
   document.addEventListener('click', (e) => {
+    if (e.target.closest('#hud-toggle')) { e.preventDefault(); e.stopPropagation(); setHud(!$('#hud').classList.contains('open')); return; }
     const b = e.target.closest('[data-act]');
-    if (b) { doAct(b.dataset.act, b); return; }
+    if (b) { setHud(false); doAct(b.dataset.act, b); return; }
     if (e.target.closest('[data-close]')) return closeModal();
+    if ($('#hud') && $('#hud').classList.contains('open') && !e.target.closest('#hud')) { setHud(false); return; }
     if (e.target.closest('#stage') && !e.target.closest('#hud') && !e.target.closest('.choices') && S.running) advance();
   });
 
@@ -405,7 +430,7 @@
     else if (a === 'save') openSave();
     else if (a === 'load') openLoad();
     else if (a === 'log') openLog();
-    else if (a === 'menu') { S.running = false; screen('title'); }
+    else if (a === 'menu') { S.running = false; setHud(false); screen('title'); }
     else if (a === 'auto') { S.auto = !S.auto; btn.classList.toggle('on', S.auto); if (S.auto && !S.typing) advance(); }
     else if (a === 'skip') { S.skip = !S.skip; btn.classList.toggle('on', S.skip); if (S.skip) advance(); }
   }

@@ -10,7 +10,7 @@ window.ENDINGS = {
   porte_ouverte: {
     tag: 'Fin — La porte',
     title: 'La porte ouverte',
-    text: "Le dossier part à trois rédactions le même soir. Naia regarde les informations dans un hôtel de Busan, la main sur le ventre, pendant que Lee Woo-jin descend un escalier de marbre entre deux hommes en costume. Il ne se retourne pas. Elle ne pleure pas. Yuna, elle, accepte de parler : six ans de silence contre une heure de caméra. Ce qu'elle garde de lui tient dans une phrase, prononcée un matin d'hiver : « tu prends de la place ». Elle prendra la sienne, désormais, ailleurs."
+    text: "Le dossier part à trois rédactions le même soir, avec l'aide de Lucía. Naia regarde les informations dans un hôtel de Busan, la main sur le ventre, pendant que Lee Woo-jin descend un escalier de marbre entre deux hommes en costume. Il ne se retourne pas. Elle ne pleure pas. Yuna accepte de parler : sept ans de silence contre une heure de caméra. Ce qu'elle garde de lui tient dans une phrase, prononcée un matin d'hiver : « tu prends de la place ». Le soir, sa mère l'appelle de Bilbao et ne dit rien pendant une minute entière."
   },
 
   le_prix: {
@@ -22,7 +22,7 @@ window.ENDINGS = {
   sans_visage: {
     tag: 'Fin — L\'inconnu',
     title: 'Sans visage',
-    text: "Elle ne l'a jamais vu dans la chambre. Pas une fois en cinq ans, pas même cette nuit-là, sous le gaz, quand il a dit son nom comme une excuse. Elle part sans un mot, avec l'enfant, et son visage reste une voix, un briquet, une main sur sa joue. Yuna ne la retient pas. Sept ans après, dans une autre ville, un téléphone sonne. Elle reconnaît le silence avant la voix. Elle raccroche. Elle ne saura jamais, et c'est la seule chose qu'il ne pourra pas lui reprendre."
+    text: "Elle n'a jamais vu le visage de l'autre homme. Pas cette nuit-là, sous le gaz, quand une main froide a remonté le drap. Elle part sans un mot, avec l'enfant, et ce visage reste une voix, une blouse, une sacoche. Yuna ne la retient pas. Sept ans après, à Bilbao, un téléphone sonne. Elle reconnaît le silence avant la voix. Elle raccroche. L'enfant porte le nom de sa mère, et le père n'aura jamais ni visage ni nom."
   },
 
   troisieme_nuit: {
