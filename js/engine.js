@@ -24,8 +24,8 @@
   const CG = (k) => `assets/cg/${k}.jpg`;
   const SPR = {
     woojin: 'assets/char/woojin.png',
-    woojin_suit: 'assets/char/woojin_suit.png',
-    woojin_tux: 'assets/char/woojin_tux.png',
+    woojin_suit: 'assets/char/woojin.png',
+    woojin_tux: 'assets/char/woojin.png',
     woojin_close: 'assets/char/woojin_close.png',
     naia: 'assets/char/naia.png',
     naia_close: 'assets/char/naia_close.png',
