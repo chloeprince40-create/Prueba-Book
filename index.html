@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>La Chambre Blanche — Lee Woo-jin</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ÉCRAN TITRE -->
+<section id="title" class="screen active">
+  <div class="title-bg"></div>
+  <div class="title-inner">
+    <p class="kicker">Roman visuel — Séoul</p>
+    <h1>La Chambre<span>Blanche</span></h1>
+    <p class="sub">Cinq ans. Une pièce scellée. Une voix derrière un intercom.</p>
+    <nav class="title-menu">
+      <button data-act="new">Nouvelle partie</button>
+      <button data-act="continue">Continuer</button>
+      <button data-act="chapters">Chapitres</button>
+      <button data-act="endings">Fins débloquées</button>
+      <button data-act="settings">Réglages</button>
+    </nav>
+    <p class="warn">Fiction. Contenu sombre : captivité, manipulation, violence psychologique.</p>
+  </div>
+</section>
+
+<!-- JEU -->
+<section id="game" class="screen">
+  <div id="stage">
+    <div id="bg-a" class="bg"></div>
+    <div id="bg-b" class="bg"></div>
+    <div id="vignette"></div>
+    <div id="gas"></div>
+
+    <div id="sprite-left" class="sprite"></div>
+    <div id="sprite-right" class="sprite right"></div>
+
+    <div id="povtag"></div>
+
+    <div id="chapter-card" class="chapter-card">
+      <p class="phase" id="cc-phase"></p>
+      <h2 id="cc-title"></h2>
+    </div>
+
+    <div id="hud">
+      <span id="hud-chapter"></span>
+      <div class="hud-actions">
+        <button data-act="log">Journal</button>
+        <button data-act="save">Sauver</button>
+        <button data-act="load">Charger</button>
+        <button data-act="auto">Auto</button>
+        <button data-act="skip">Passer</button>
+        <button data-act="menu">Menu</button>
+      </div>
+    </div>
+
+    <div id="dialogue" class="dialogue">
+      <div id="nameplate"></div>
+      <p id="text"></p>
+      <span id="next">▼</span>
+    </div>
+
+    <div id="choices" class="choices"></div>
+  </div>
+</section>
+
+<!-- FIN -->
+<section id="ending" class="screen">
+  <div class="ending-bg"></div>
+  <div class="ending-inner">
+    <p class="kicker" id="ending-tag"></p>
+    <h1 id="ending-title"></h1>
+    <p id="ending-text"></p>
+    <nav class="title-menu">
+      <button data-act="endings">Voir les fins</button>
+      <button data-act="new">Recommencer</button>
+    </nav>
+  </div>
+</section>
+
+<!-- MODALES -->
+<div id="modal" class="modal">
+  <div class="modal-box">
+    <h3 id="modal-title"></h3>
+    <div id="modal-body"></div>
+    <button class="close" data-close="1">Fermer</button>
+  </div>
+</div>
+
+<script src="js/script/phase1.js"></script>
+<script src="js/script/phase2.js"></script>
+<script src="js/script/phase3.js"></script>
+<script src="js/script/phase4.js"></script>
+<script src="js/script/phase5.js"></script>
+<script src="js/script/endings.js"></script>
+<script src="js/engine.js"></script>
+</body>
+</html>
