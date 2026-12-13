@@ -35,5 +35,35 @@ window.ENDINGS = {
     tag: 'Fin — La chambre',
     title: 'La chambre',
     text: "Il se passe une chose que personne n'a prévue : elle croit encore à la pièce. Elle retourne à la maison, elle demande la chambre, et il finit par la lui montrer. Le lit. La grille. Le faux calendrier. Elle reste debout au milieu, très calme, et elle comprend qu'aucun amour ne pèse plus lourd que cinq ans. La porte se referme de l'extérieur. Cette fois, personne ne la verrouille. Personne n'a besoin de le faire. En bas, dans le jardin, une femme en manteau gris attend une réponse qui ne viendra pas."
+  },
+
+  maison_ouverte: {
+    tag: 'Fin — La maison ouverte',
+    title: 'La maison ouverte',
+    text: "Le père entre, s'assoit, et prend son petit-fils dans ses bras avec une maladresse qui ne lui ressemble pas. Il ne dit pas un mot sur le nom, ni sur le rapport, ni sur l'argent. Il revient un mois plus tard, puis un autre, et chaque fois Naia le laisse entrer. Pas par pardon : parce qu'un enfant qui voit son grand-père est un enfant qui n'aura pas à le chercher plus tard. Woo-jin continue la thérapie, deux fois par mois. Un jour, il oublie de compter les respirations. Il s'en aperçoit le soir et il en parle à Naia, et elle rit. La porte de la maison n'a plus de serrure extérieure. La tasse de Naia est toujours sur la table, mais elle est vide, et personne ne la range."
+  },
+
+  nom_propre: {
+    tag: 'Fin — Le nom',
+    title: 'Le nom propre',
+    text: "Elle ferme la porte au père Lee et elle ne la rouvre pas. Le nom de la famille reste dehors, avec les avocats, les offres et les tombes. Naia garde le sien. Tae porte le nom de sa mère, et un jour il demandera pourquoi. Elle lui racontera une version courte, puis une version longue, et il choisira. Woo-jin vit à part, deux rues plus loin, et il vient le dimanche. Il n'a pas le droit de rester dormir. Il ne le demande plus. Le père Lee meurt seul dans une maison de marbre. Le jour de l'enterrement, Naia ne vient pas, mais elle laisse la porte de service ouverte, au cas où quelqu'un voudrait entrer."
+  },
+
+  arrestation: {
+    tag: 'Fin — Page 202',
+    title: 'L\'arrestation',
+    text: "Elle appelle. Elle donne l'adresse, le cahier, les dates. La police arrive en neuf minutes. Woo-jin ne résiste pas. Au moment de partir, il regarde l'enfant endormi dans le berceau et il demande une seule chose : que Naia lui dise son nom. Elle le dit. Il le répète une fois, comme on range une adresse. Le procès dure deux ans et remplit les journaux. M. Han témoigne contre lui et disparaît avec sa fille à Incheon. Yuna témoigne aussi. Naia ne va pas à l'audience. Elle lit le verdict dans un hôtel de Busan, Tae sur ses genoux, et elle commande deux cafés par habitude. Elle en boit un."
+  },
+
+  page_202: {
+    tag: 'Fin — Page 202',
+    title: 'Page 202',
+    text: "Le cahier part chez Lucía à minuit. À sept heures, il est sur trois sites. À midi, il est à la télévision. Le père Lee organise une conférence de presse et n'y survit pas : il meurt d'une crise cardiaque trois semaines plus tard, en costume, devant un notaire. Woo-jin ne se défend pas. Il donne une interview unique, dans laquelle il dit une phrase qui restera : « J'ai voulu savoir qu'ils étaient en sécurité, et j'ai construit exactement la pièce d'où ils étaient partis. » Naia ne regarde pas. Elle est à Séville, chez sa mère, et Tae joue avec une cuillère sur le carrelage. Lucía écrit le livre. Naia refuse d'y mettre son nom. La page deux cent deux est la dernière, et elle est vide exprès."
+  },
+
+  recommencer: {
+    tag: 'Fin — Recommencer',
+    title: 'Recommencer',
+    text: "Elle lui laisse une heure. Pas une minute de plus. Il tient l'enfant contre lui dans la chambre blanche, et il ne parle pas, et c'est la seule heure de sa vie où il ne compte rien. Puis elle reprend Tae, elle sort, et elle ne se retourne pas. Il ne les suit pas. Il ne les suivra plus. Six mois plus tard, elle ouvre un cabinet de comptabilité dans une ville moyenne, sous un autre nom. Tae apprend à courir dans un jardin public. Un jour, il demande pourquoi il n'a pas de père, et elle répond : tu en as un, quelque part, et il n'a pas su. Elle referme la porte de l'appartement et elle l'ouvre le matin, et personne ne l'a fermée à clé."
   }
 };

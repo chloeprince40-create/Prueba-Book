@@ -204,6 +204,11 @@
         else S.node++;
         continue;
       }
+      if (k === 'ifcmp') {
+        if ((S.flags[n[1]] || 0) >= (S.flags[n[2]] || 0)) { const i = labelIndex(n[3]); S.node = i >= 0 ? i + 1 : S.node + 1; }
+        else S.node++;
+        continue;
+      }
       if (k === 'jump') { const i = chapterIndex(n[1]); startChapter(i, 0); return; }
       if (k === 'end') { showEnding(n[1]); return; }
       if (k === 'choice') { S.node++; renderChoices(n[1]); return; }

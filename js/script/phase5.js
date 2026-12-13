@@ -262,6 +262,7 @@
     ['N', 'Naia', "— Je sais pas. Et toi non plus. C'est ça, le pire."],
     ['A', "*Yuna attend dans le couloir. Elle n'entre pas. Elle a posé sa valise contre le mur de marbre et elle regarde ses propres mains.*"],
     ['choice', [
+      { t: 'Attendre la naissance. Il y a une vie après cette nuit.', go: 'ch47' },
       { t: '« Je reste. Mais je te regarde. Chaque jour. »', flag: { lien: 2 }, end: 'deux_verres' },
       { t: 'Envoyer le dossier. Le faire tomber. Partir avec ce qui reste.', flag: { lucidite: 2 }, end: 'porte_ouverte' },
       { t: 'Lui prendre tout. Argent, dossier, conglomérat. Et qu\'il vive avec.', flag: { calcul: 2 }, end: 'le_prix' },
