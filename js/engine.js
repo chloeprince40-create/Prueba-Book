@@ -23,12 +23,12 @@
   const BG = (k) => `assets/bg/${k}.jpg`;
   const CG = (k) => `assets/cg/${k}.jpg`;
   const SPR = {
-    woojin: 'assets/char/woojin.png',
-    woojin_suit: 'assets/char/woojin_suit.png',
-    woojin_tux: 'assets/char/woojin_tux.png',
-    woojin_close: 'assets/char/woojin_close.png',
-    naia: 'assets/char/naia.png',
-    naia_close: 'assets/char/naia_close.png',
+    woojin: 'assets/refs/webtoon-woojin-full.jpg',
+    woojin_suit: 'assets/refs/webtoon-woojin-full.jpg',
+    woojin_tux: 'assets/refs/webtoon-woojin-full.jpg',
+    woojin_close: 'assets/refs/webtoon-woojin-bust.jpg',
+    naia: 'assets/refs/webtoon-naia-full.jpg',
+    naia_close: 'assets/refs/webtoon-naia-full.jpg',
     father: 'assets/char/father.png',
     seoyeon: 'assets/char/seoyeon.png',
     seoah: 'assets/char/seoah.png'
@@ -126,6 +126,7 @@
     const target = key.endsWith('_r') ? elR : el;
     const k = key.endsWith('_r') ? key.slice(0, -2) : key;
     target.style.backgroundImage = `url("${SPR[k] || SPR.woojin}")`;
+    target.classList.add("webtoon");
     setTimeout(() => target.classList.add('on'), 30);
   }
   function clearSprites() {
