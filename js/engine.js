@@ -119,6 +119,7 @@
   function setSprite(key) {
     const el = $('#sprite-left');
     const elR = $('#sprite-right');
+    if (key === 'naia' || key === 'naia_close') { clearSprites(); return; }
     if (S.spNow === key) return;
     S.spNow = key;
     el.classList.remove('on'); elR.classList.remove('on');
@@ -126,6 +127,7 @@
     const target = key.endsWith('_r') ? elR : el;
     const k = key.endsWith('_r') ? key.slice(0, -2) : key;
     target.style.backgroundImage = `url("${SPR[k] || SPR.woojin}")`;
+    target.classList.add('webtoon');
     setTimeout(() => target.classList.add('on'), 30);
   }
   function clearSprites() {
