@@ -73,6 +73,7 @@ h1 span{display:block;color:var(--amber);font-style:italic}
 }
 .sprite.on{opacity:1}
 .sprite.webtoon{
+  height:66%;
   background-size:contain;
   background-position:center bottom;
   filter:brightness(.98) saturate(.9) contrast(1.02) drop-shadow(0 10px 26px rgba(0,0,0,.52));

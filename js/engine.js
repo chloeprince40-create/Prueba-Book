@@ -201,7 +201,7 @@
           const base = SPR_NAME[who];
           const cur = S.spNow || '';
           const same = base && (cur === base || cur.indexOf(base + '_') === 0);
-          if (!same) setSprite(base || null);
+          if (base && !same) setSprite(base);
         }
         const np = $('#nameplate');
         np.textContent = who;
