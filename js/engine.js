@@ -107,6 +107,7 @@
     $('#dialogue').classList.remove('on');
     $('#choices').classList.remove('on');
     clearSprites();
+    setMeter(null);
   }
 
   /* ---------- décor ---------- */
@@ -197,6 +198,7 @@
       if (k === 'warm') { $('#vignette').classList.toggle('warm', !!n[1]); S.node++; continue; }
       if (k === 'flag') { S.flags[n[1]] = (S.flags[n[1]] || 0) + (n[2] || 1); S.node++; continue; }
       if (k === 'pov') { setPov(n[1]); S.node++; continue; }
+      if (k === 'meter') { setMeter(n[1]); S.node++; continue; }
       if (k === 'label') { S.node++; continue; }
       if (k === 'goto') { const i = labelIndex(n[1]); S.node = i >= 0 ? i + 1 : S.node + 1; continue; }
       if (k === 'if') {
@@ -296,6 +298,17 @@
     stage.classList.add('pov');
     tag.textContent = `Point de vue — ${who}`;
     tag.classList.add('on');
+  }
+
+  /* ---------- jauge de mémoire ---------- */
+  function setMeter(v) {
+    const el = $('#memory-meter');
+    if (!el) return;
+    if (v === null || v === undefined) { el.classList.remove('on'); return; }
+    S.flags.memoire = Math.max(S.flags.memoire || 0, v);
+    el.classList.add('on');
+    const seg = el.querySelectorAll('i');
+    seg.forEach((s, i) => s.classList.toggle('full', i < v));
   }
 
   function flashGas() {    const g = $('#gas');
