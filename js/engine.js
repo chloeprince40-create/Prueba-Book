@@ -325,6 +325,11 @@
     $('#ending-tag').textContent = e.tag || 'Fin';
     $('#ending-title').textContent = e.title;
     $('#ending-text').textContent = e.text;
+    const epi = window.EPILOGUES && window.EPILOGUES[id];
+    const ep = epi ? epi(S.flags || {}) : '';
+    const epEl = $('#ending-epilogue');
+    epEl.textContent = ep;
+    epEl.classList.toggle('on', !!ep);
     S.running = false;
     clearTimeout(S.timer);
   }
