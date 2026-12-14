@@ -27,7 +27,7 @@
     ['goto', 'apres'],
     ['label', 'couvrir'],
     ['N', 'Naia', "— Je ne sais rien de lui. Il a été gentil. C'est tout."],
-    ['A', "*L'inspectrice la regarde comme on regarde une femme qui protège un homme qui pourrait être son bourreau et son amant.*"],
+    ['A', "*L'inspectrice la regarde comme on regarde une femme qui protège un homme qui pourrait être deux hommes.*"],
     ['W', 'Baek', "— Vous savez que je reviendrai."],
     ['N', 'Naia', "— Oui."],
     ['goto', 'apres'],
