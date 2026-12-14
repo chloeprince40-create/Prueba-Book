@@ -317,7 +317,7 @@
     ['N', 'Naia', "— Il respire."],
     ['W', 'Woo-jin', "— Oui. Je vérifie quand même."],
     ['A', "*Elle regarde la scène plus longtemps qu'elle ne le devrait. Un homme de trente-huit ans compte les respirations d'un bébé de deux mois, et il les compte comme il comptait les tasses.*"],
-    ['A', "*Depuis la naissance, les souvenirs reviennent par morceaux : l'odeur du linge propre, une voix basse dans l'escalier, une main froide sur son avant-bras. Elle les écrit dans un carnet, à côté des comptes du foyer. Un jour, elle comprendra ce que ces lignes ont en commun.*"],
+    ['A', "*Depuis la naissance, les souvenirs reviennent par morceaux : l'odeur du linge propre, une voix basse dans l'escalier, une main froide sur son avant-bras. Elle les écrit dans un carnet, à côté des comptes du foyer. Elle n'a plus besoin de chercher ce que ces lignes ont en commun : il le lui a dit lui-même, dans la chambre blanche. Ce qui reste à faire, c'est de mettre des dates.*"],
     ['N', 'Naia', "— Combien de fois par nuit?"],
     ['W', 'Woo-jin', "— ...Six. Sept."],
     ['N', 'Naia', "— Depuis quand?"],
