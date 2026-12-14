@@ -330,8 +330,8 @@
     ['A', "*Deux lignes.*"],
     ['N', 'Naia', "— ...Non."],
     ['A', "*Elle s'assoit sur le rebord de la baignoire et reste là jusqu'à ce que l'eau chaude devienne froide.*"],
-    ['A', "*Le calcul est simple et il ne donne rien. Deux mois avec lui. Et cinq mois plus tôt, la nuit du gaz, un homme qu'elle n'a pas vu. Deux dates possibles, deux hommes possibles, un seul visage connu.*"],
-    ['N', 'Naia', "— Je sais pas qui est le père."],
+    ['A', "*Deux mois avec lui. Un seul homme. Et pourtant, depuis qu'elle l'a vu dans l'escalier, elle n'est plus sûre de rien. Il y a des nuits dont elle ne sait rien, et des mains qu'elle n'a pas vues.*"],
+    ['N', 'Naia', "— Je sais pas comment lui dire."],
     ['A', "*Elle le dit à voix haute, une fois, dans la salle de bain vide, et la phrase reste accrochée au carrelage.*"],
     ['choice', [
       { t: 'Le lui dire. Ce soir. Tout de suite.', flag: { lien: 2, lucidite: 1 }, to: 'dire' },
@@ -358,12 +358,288 @@
     ['N', 'Naia', "— Dix jours."],
     ['N', 'Naia', "— Et si je décidais de savoir qui c'est?"],
     ['A', "*Il la regarde. Il ne répond pas. Il a la réponse dans la gorge, et Naia voit, pour la première fois, quelque chose qu'elle n'a jamais vu chez lui : la peur.*"],
-    ['flag', 'enceinte', 3]
+    ['A', "*Le lendemain, il part pour Busan avec M. Han. Il ne dit pas un mot de ce qu'il va y chercher.*"],
+    ['A', "*Ces quatre jours-là sont les derniers jours avant le gaz. Elle ne le sait pas encore. Personne ne le sait.*"],
+    ['flag', 'enceinte', 3],
+    ['jump', 'ch40']
   ]
 },
 
 {
-  id: 'ch39b', phase: 5, phaseName: 'La version blanche', title: 'Jour 49 — Le gaz',
+  id: 'ch40', phase: 5, phaseName: 'Avant le gaz', title: 'Jour 49 — La photo',
+  nodes: [
+    ['bg', 'office'],
+    ['A', "*Quatre jours avant le gaz. Elle ne le sait pas encore, et c'est ce qui rend ces pages faciles à relire.*"],
+    ['A', "*M. Han pose l'enveloppe sur le bureau à huit heures du matin, comme il pose tout : sans un mot, avec deux doigts.*"],
+    ['W', 'Woo-jin', "— C'est quoi?"],
+    ['W', 'M. Han', "— Busan. Un marché de poisson. Hier."],
+    ['A', "*La photo est mauvaise. Prise au téléphone, de loin, entre deux étals. Une femme en manteau gris qui rit avec un vendeur.*"],
+    ['A', "*Woo-jin ne bouge pas pendant onze secondes. Puis il met les deux mains à plat sur la photo, comme si elle allait s'envoler.*"],
+    ['W', 'Woo-jin', "— C'est pas elle."],
+    ['W', 'M. Han', "— C'est elle. J'ai vérifié trois fois."],
+    ['W', 'Woo-jin', "— Elle est morte. Il y a un corps. Il y a une tombe avec son nom."],
+    ['W', 'M. Han', "— Il y a une tombe avec un nom. Ça fait pas la même chose."],
+    ['W', 'Woo-jin', "— Sept ans. Sept ans que je paie une tombe."],
+    ['W', 'M. Han', "— Sept ans que votre père paie une femme à Busan pour se taire."],
+    ['choice', [
+      { t: 'Lui ordonner de la faire venir. Ici. Ce soir.', flag: { preuve: 2, haine: 1 }, to: 'venir' },
+      { t: 'Lui demander de ne rien faire. Pas encore. Pas comme ça.', flag: { calme: 2, lucidite: 1 }, to: 'attendre' },
+      { t: 'Prendre la voiture et descendre à Busan seul. Tout de suite.', flag: { lien: 2, calcul: 1 }, to: 'descendre' }
+    ]],
+    ['label', 'venir'],
+    ['W', 'Woo-jin', "— Ramène-la. Ce soir. Je veux la voir dans ce bureau."],
+    ['W', 'M. Han', "— Elle ne montera pas. Elle a une vie."],
+    ['W', 'Woo-jin', "— Alors prends sa vie et ramène-la quand même."],
+    ['goto', 'apres'],
+    ['label', 'attendre'],
+    ['W', 'Woo-jin', "— Ne fais rien. Pas encore. Je veux savoir qui je suis avant de la voir."],
+    ['W', 'M. Han', "— Et si vous ne le savez jamais?"],
+    ['W', 'Woo-jin', "— Alors je l'aurai laissée vivre. C'est déjà ça."],
+    ['goto', 'apres'],
+    ['label', 'descendre'],
+    ['A', "*Il prend les clés, descend au garage, et il roule trois heures dans le noir. À l'entrée de Busan, il s'arrête sur une aire, et il ne descend pas. Il regarde les lumières du port.*"],
+    ['A', "*Puis il fait demi-tour. Il ne saura jamais pourquoi.*"],
+    ['goto', 'apres'],
+    ['label', 'apres'],
+    ['A', "*Il ne descend pas. Il envoie M. Han avec une phrase que Naia n'entendra jamais : « tu la ramènes. Si elle veut pas venir, tu me le dis, et tu restes avec elle. »*"],
+    ['W', 'Woo-jin', "— ...Elle a ri. Sur la photo. Elle a ri."],
+    ['A', "*Il le dit à la pièce, comme il parlait aux murs de la chambre, sans attendre de réponse.*"],
+    ['flag', 'photo_yuna', 4]
+  ]
+},
+
+{
+  id: 'ch41', phase: 5, phaseName: 'Avant le gaz', title: 'Jour 50 — La page 201',
+  nodes: [
+    ['bg', 'apartment'],
+    ['A', "*Le dossier de Ji-eun fait trois cents pages. Naia le lit en trois nuits, avec un surligneur et une règle.*"],
+    ['A', "*Page deux cent un : un versement mensuel. Bénéficiaire : une adresse à Busan. Paiement depuis une fondation au nom de Lee Yuna.*"],
+    ['N', 'Naia', "— Une fondation au nom d'une morte qui paie quelqu'un tous les mois."],
+    ['W', 'Woo-jin', "— T'as trouvé quoi?"],
+    ['N', 'Naia', "— Rien. Des comptes."],
+    ['A', "*Elle referme le dossier. Elle ment pour la première fois depuis qu'elle le connaît, et le mensonge passe tout seul.*"],
+    ['N', 'Naia', "— Tu savais que Ji-eun gardait des copies?"],
+    ['W', 'Woo-jin', "— Non."],
+    ['N', 'Naia', "— Tu sais ce qu'il y a dedans?"],
+    ['W', 'Woo-jin', "— J'ai jamais voulu lire la fin."],
+    ['N', 'Naia', "— Pourquoi?"],
+    ['W', 'Woo-jin', "— Parce que les fins, dans ma famille, on les signe."],
+    ['choice', [
+      { t: 'Lui dire ce qu\'il y a à la page deux cent un. Maintenant.', flag: { haine: 2, lucidite: 1, page_dite: 1 }, to: 'dire' },
+      { t: 'Garder la page. Aller à Busan seule.', flag: { preuve: 3, calcul: 1, page_gardee: 1 }, to: 'garder' },
+      { t: 'Appeler le numéro de Busan depuis la cuisine, à voix basse.', flag: { calcul: 2 }, to: 'appeler' }
+    ]],
+    ['label', 'dire'],
+    ['N', 'Naia', "— Page deux cent un. Un versement mensuel. Une fondation au nom de Lee Yuna. Elle est vivante."],
+    ['A', "*Woo-jin ne bouge pas. Il regarde la page, puis la fenêtre, puis ses mains.*"],
+    ['W', 'Woo-jin', "— Dis-le encore."],
+    ['N', 'Naia', "— Elle est vivante."],
+    ['goto', 'apres'],
+    ['label', 'garder'],
+    ['A', "*Elle referme le dossier et le range dans son sac. Elle ne dit rien. Elle prend le premier train et elle ne laisse pas d'adresse.*"],
+    ['goto', 'apres'],
+    ['label', 'appeler'],
+    ['A', "*Elle appelle de la cuisine, la porte fermée, le robinet ouvert. Le numéro sonne longtemps. Une voix de femme, prudente, répond enfin.*"],
+    ['goto', 'apres'],
+    ['label', 'apres'],
+    ['if', 'page_dite', 1, 'sans_appel'],
+    ['if', 'page_gardee', 1, 'sans_appel'],
+    ['A', "*Elle appelle depuis la cuisine, la porte fermée, le robinet ouvert. Une voix de femme, prudente.*"],
+    ['W', 'Une voix', "— Oui?"],
+    ['N', 'Naia', "— Je cherche Lee Yuna."],
+    ['W', 'Une voix', "— Qui la demande?"],
+    ['N', 'Naia', "— Naia. J'ai signé un rapport, il y a longtemps. Un rapport qui a servi à la faire passer pour morte."],
+    ['A', "*Un silence si long qu'elle croit que la ligne est coupée.*"],
+    ['W', 'Une voix', "— Le rapport de la page douze. Je sais. Donnez-moi l'adresse. Je viens."],
+    ['goto', 'fin'],
+    ['label', 'sans_appel'],
+    ['A', "*Elle ne téléphone pas. Elle laisse le numéro de Busan sur la table, à côté de la page, et elle attend le matin.*"],
+    ['label', 'fin'],
+    ['flag', 'yuna_vivante', 4]
+  ]
+},
+
+{
+  id: 'ch42', phase: 5, phaseName: 'Avant le gaz', title: 'Jour 51 — Le train',
+  nodes: [
+    ['bg', 'street'],
+    ['A', "*Le train part à six heures. Naia s'assoit côté fenêtre, la main sur le dossier, et regarde Séoul s'éloigner.*"],
+    ['A', "*Elle a le ventre qui tire depuis une semaine. Elle a arrêté le café.*"],
+    ['W', 'Une voix', "— Vous allez bien?"],
+    ['N', 'Naia', "— Oui. Merci."],
+    ['W', 'Une voix', "— Vous avez l'air..."],
+    ['N', 'Naia', "— J'ai l'air d'une femme qui sort de cinq ans de silence."],
+    ['A', "*La femme hoche la tête et retourne à son téléphone. Personne ne demande de détails. C'est ce que Naia préfère dans les trains.*"],
+    ['A', "*Trois heures plus tard, une femme en manteau gris l'attend sur le quai, seule, un sac de courses à la main, avec le même visage fermé que son frère.*"],
+    ['W', 'Yuna', "— Vous êtes la fille qui a écrit le rapport?"],
+    ['N', 'Naia', "— Oui."],
+    ['W', 'Yuna', "— Vous avez l'air d'une femme qui a marché longtemps."],
+    ['N', 'Naia', "— Cinq ans."],
+    ['W', 'Yuna', "— Moi, sept."],
+    ['flag', 'yuna_vivante2', 4]
+  ]
+},
+
+{
+  id: 'ch43', phase: 5, phaseName: 'Avant le gaz', title: 'Jour 51 — Busan, la cuisine',
+  nodes: [
+    ['bg', 'street'],
+    ['A', "*Elles marchent. Le port sent le sel et le gasoil. Yuna connaît les raccourcis, les chiens, les vendeurs.*"],
+    ['W', 'Yuna', "— Vous voulez du thé? J'ai que du thé."],
+    ['N', 'Naia', "— Je prends le thé."],
+    ['A', "*L'appartement est petit, propre, avec des livres espagnols empilés par terre et une fenêtre qui donne sur les grues.*"],
+    ['W', 'Yuna', "— Sept ans que mon frère paie une tombe. Il croit que c'est moi, dans la voiture."],
+    ['N', 'Naia', "— Il y avait un corps."],
+    ['W', 'Yuna', "— Le corps d'une femme qui a accepté de l'argent pour ne plus jamais rien dire. Mon père a organisé ça. Moi, j'ai laissé faire."],
+    ['N', 'Naia', "— Pourquoi?"],
+    ['W', 'Yuna', "— Parce que j'avais dix-huit ans et que je l'aimais d'une façon qui n'était pas une façon de sœur."],
+    ['A', "*Naia pose sa tasse. Elle la pose très doucement, pour ne pas faire de bruit, parce que le bruit voudrait dire quelque chose.*"],
+    ['W', 'Yuna', "— Dix ans de ça. Dix ans à me réveiller avec son nom dans la bouche."],
+    ['W', 'Yuna', "— Le jour où je lui ai dit, il s'est levé et il est sorti. Il est revenu trois heures plus tard avec un verre et il m'a parlé de chiffres."],
+    ['W', 'Yuna', "— Trois mois après, mon père m'a proposé la voiture, le corps, et Busan. J'ai dit oui. Pas pour l'oublier : pour qu'il puisse vivre."],
+    ['N', 'Naia', "— Je comprends pas la différence."],
+    ['W', 'Yuna', "— Moi non plus, certains jours."],
+    ['choice', [
+      { t: 'Lui dire ce qu\'il t\'a fait. Tout. Sans rien adoucir.', flag: { haine: 2, preuve: 2 }, to: 'tout' },
+      { t: 'Ne rien dire. Elle est innocente, elle aussi. C\'est tout le problème.', flag: { calme: 2 }, to: 'rien' },
+      { t: 'Lui demander de rentrer à Séoul avec toi. Maintenant.', flag: { calcul: 2, lucidite: 1 }, to: 'rentrer' }
+    ]],
+    ['label', 'tout'],
+    ['A', "*Naia parle. Une heure. La chambre, le gaz, le protocole, la nuit sans visage. Elle ne pleure pas. Yuna non plus. Elles finissent leur thé froid.*"],
+    ['goto', 'apres'],
+    ['label', 'rien'],
+    ['A', "*Elle ne dit rien de la chambre. Elle parle de Séoul, de la pluie, des trains. Yuna l'écoute et comprend quand même, parce qu'elle a le même silence dans la bouche.*"],
+    ['goto', 'apres'],
+    ['label', 'rentrer'],
+    ['W', 'Yuna', "— Rentrer à Séoul? Pour quoi faire?"],
+    ['N', 'Naia', "— Pour qu'il nous voie ensemble. C'est la seule chose qu'il craindra jamais."],
+    ['goto', 'apres'],
+    ['label', 'apres'],
+    ['A', "*Elles restent une heure dans la cuisine, la tasse entre les mains, à se taire par morceaux.*"],
+    ['A', "*Yuna écoute sans l'interrompre. Puis elle dit, la tasse en l'air :*"],
+    ['W', 'Yuna', "— Il m'a eue, moi aussi. Pas comme ça. Mais il m'a eue. Il aime les gens qui restent malgré lui."],
+    ['flag', 'yuna_rencontre', 4]
+  ]
+},
+
+{
+  id: 'ch44', phase: 5, phaseName: 'Avant le gaz', title: 'Jour 52 — L\'héritier',
+  nodes: [
+    ['bg', 'father_office'],
+    ['spr', 'father'],
+    ['A', "*Le père la reçoit debout. Pas de chaise pour elle. Le bureau sent le cigare éteint et le papier neuf.*"],
+    ['W', 'Lee Jae-hyun', "— Vous portez mon nom sur un dossier médical. Ça se corrige."],
+    ['N', 'Naia', "— Je ne porte pas votre nom."],
+    ['W', 'Lee Jae-hyun', "— Vous portez mon petit-fils. C'est plus durable qu'une bague."],
+    ['A', "*Il pousse une enveloppe sur le bois. Épaisse. Deux doigts, pas plus.*"],
+    ['W', 'Lee Jae-hyun', "— Une clinique en Suisse, une rente, un visa. Vous disparaissez. L'enfant reste."],
+    ['N', 'Naia', "— Je reste."],
+    ['W', 'Lee Jae-hyun', "— Alors vous signez ceci. Vous renoncez à tout ce que vous savez, y compris ce que vous croyez savoir sur ma fille."],
+    ['N', 'Naia', "— Votre fille est vivante. Vous le savez mieux que moi."],
+    ['A', "*Le père ne cille pas. Il range le stylo et regarde la ville.*"],
+    ['W', 'Lee Jae-hyun', "— Ma fille est morte à dix-huit ans. Ce qui vit à Busan est une employée que je paie pour être discrète."],
+    ['choice', [
+      { t: "Signer. Sauver l'enfant. Le reste est déjà perdu.", flag: { calcul: 3, haine: 1 }, to: 'signer' },
+      { t: "Refuser, et partir avec l'enveloppe. Elle est à toi maintenant.", flag: { lucidite: 2, preuve: 2 }, to: 'refuser' },
+      { t: "Lui dire : « Votre fille est vivante. Et elle vous attend. »", flag: { haine: 2, lien: 1 }, to: 'fille' }
+    ]],
+    ['label', 'signer'],
+    ['A', "*Elle signe. Le stylo est lourd. Le père range la feuille sans la lire, et il a déjà oublié son nom.*"],
+    ['W', 'Lee Jae-hyun', "— Bonne décision. Vous verrez, on s'habitue à la propreté."],
+    ['goto', 'apres'],
+    ['label', 'refuser'],
+    ['N', 'Naia', "— Non. Gardez votre clinique. Je garde l'enveloppe, et je pars avec."],
+    ['A', "*Deux gardes bougent. Le père lève la main. Elle sort avec l'enveloppe contre elle, et personne ne la suit.*"],
+    ['goto', 'apres'],
+    ['label', 'fille'],
+    ['N', 'Naia', "— Votre fille est vivante. Elle est à Busan. Et elle vous attend depuis sept ans."],
+    ['A', "*Le père ne cille pas. Mais sa main, sur le bureau, se referme sur le vide.*"],
+    ['W', 'Lee Jae-hyun', "— Ma fille est morte. Ce qui vit là-bas est une employée."],
+    ['goto', 'apres'],
+    ['label', 'apres'],
+    ['pov', 'Lee Woo-jin'],
+    ['bg', 'corridor'],
+    ['A', "*Woo-jin attend dans le couloir du quarantième étage, dos au mur de marbre, comme un enfant qu'on a oublié de faire entrer.*"],
+    ['W', 'Woo-jin', "— Elle a signé, non?"],
+    ['A', "*Personne ne répond.*"],
+    ['W', 'Woo-jin', "— Pour une fois, j'aurais voulu qu'elle signe pas."],
+    ['pov', null],
+    ['flag', 'heritier', 3]
+  ]
+},
+
+{
+  id: 'ch45', phase: 5, phaseName: 'Avant le gaz', title: 'Jour 52 — Le penthouse',
+  nodes: [
+    ['bg', 'suite'],
+    ['A', "*Le penthouse sent le neuf. M. Han a fait monter deux valises et une femme en manteau gris, et il est redescendu sans un mot.*"],
+    ['spr', 'woojin'],
+    ['W', 'Woo-jin', "— Sept ans."],
+    ['W', 'Yuna', "— Sept ans."],
+    ['W', 'Woo-jin', "— Tu es entrée dans ce bureau et tu m'as dit que tu m'aimais. Et je suis sorti."],
+    ['W', 'Yuna', "— Oui."],
+    ['W', 'Woo-jin', "— J'ai rien trouvé à te répondre pendant sept ans. Et quand j'ai enfin trouvé quelque chose, c'était une chambre au sous-sol."],
+    ['W', 'Yuna', "— M. Han m'a raconté. Pas tout, mais assez."],
+    ['A', "*Elle s'approche de la baie. Elle ne le touche pas. Elle regarde la ville comme une chose qu'elle a le droit de regarder.*"],
+    ['W', 'Yuna', "— Je suis partie pour eux. Pour papa, pour le nom, pour que tu puisses être l'héritier sans avoir à répondre à ça. Pas pour t'oublier."],
+    ['W', 'Woo-jin', "— Tu veux quoi, maintenant?"],
+    ['W', 'Yuna', "— Recommencer. Pas la famille. Pas le nom. Nous deux, dans une pièce où il n'y a personne d'autre."],
+    ['W', 'Woo-jin', "— Il y a une femme en bas. Elle est enceinte. Elle porte mon enfant et elle sait pas qui je suis."],
+    ['W', 'Yuna', "— Alors dis-lui."],
+    ['W', 'Woo-jin', "— Si je lui dis, je la perds."],
+    ['W', 'Yuna', "— Si tu lui dis pas, tu la perds pareil, et tu le sauras jamais."],
+    ['bg', 'corridor'],
+    ['A', "*On frappe. Trois coups, fermes, avec le plat de la main.*"],
+    ['N', 'Naia', "— Ouvre."],
+    ['A', "*La porte s'ouvre. Yuna est debout derrière lui, avec le même visage fermé, et Naia comprend tout en une seconde : le versement, la tombe, le silence, la nuit dans le noir.*"],
+    ['N', 'Naia', "— ...C'est elle."],
+    ['W', 'Woo-jin', "— Naia."],
+    ['N', 'Naia', "— C'est elle. Et toi, t'es qui, exactement? Le type qui m'a sauvée, ou celui qui m'a eue à la fin?"],
+    ['A', "*Le silence du penthouse est le même que celui de la chambre, à un étage près.*"],
+    ['flag', 'penthouse', 4]
+  ]
+},
+
+{
+  id: 'ch46', phase: 5, phaseName: 'Avant le gaz', title: 'Jour 52 — Minuit',
+  nodes: [
+    ['bg', 'office'], ['warm', false],
+    ['A', "*Il est debout au milieu du bureau, sans manteau, une cigarette éteinte entre les doigts depuis vingt minutes. Il a vieilli de dix ans en une journée.*"],
+    ['W', 'Woo-jin', "— Dis-le encore."],
+    ['N', 'Naia', "— Elle est vivante. Elle a monté sa mort avec ton père. Mon rapport, c'était sa couverture."],
+    ['W', 'Woo-jin', "— ...Cinq ans."],
+    ['N', 'Naia', "— Cinq ans."],
+    ['A', "*Il rit. Un seul son, très bas, et il s'arrête net, la main sur la poitrine. Il sort le flacon, en prend deux, sans eau.*"],
+    ['W', 'Woo-jin', "— Tu peux tout envoyer à la presse. Le dossier, la laisse, la chambre. Tout."],
+    ['N', 'Naia', "— Je sais."],
+    ['W', 'Woo-jin', "— Alors pourquoi t'es encore là?"],
+    ['A', "*Parce qu'il n'y a pas de bonne réponse. Parce que tout ce qu'elle a de propre en elle, il l'a fabriqué à sa main.*"],
+    ['W', 'Woo-jin', "— Une chose, avant que tu décides. La nuit, dans la chambre. La première. Je t'ai dit que je t'avais trouvée comme ça. C'était pas vrai."],
+    ['A', "*Le silence tombe comme une porte blindée. Naia ne bouge pas. Elle revoit une main sur son avant-bras, l'odeur de linge propre, une voix qui ne montait jamais.*"],
+    ['N', 'Naia', "— Comment c'était, alors?"],
+    ['W', 'Woo-jin', "— Tu étais là. Et je suis resté. C'est tout ce que je peux dire sans que tu me haïsses."],
+    ['N', 'Naia', "— Alors dis-le mal. Je te haïrai après."],
+    ['A', "*Il ouvre la bouche. Il la referme. Il regarde la fenêtre, la ville, ses mains, dans cet ordre. Le lecteur voit ce qu'elle ne voit pas : un homme qui n'a pas de version.*"],
+    ['W', 'Woo-jin', "— L'enfant. Il est de moi. Ça, je le sais."],
+    ['N', 'Naia', "— Tu le sais comment?"],
+    ['W', 'Woo-jin', "— Parce que ça peut pas être autrement."],
+    ['A', "*C'est vrai et c'est faux à la fois, et elle ne sait pas encore lequel des deux la trompe. Elle range la phrase avec les autres, et elle attend.*"],
+    ['A', "*Le lendemain matin, le chauffe-eau se met à faire un bruit de gorge.*"],
+    ['A', "*Yuna attend dans le couloir. Elle n'entre pas. Elle a posé sa valise contre le mur de marbre et elle regarde ses propres mains.*"],
+    ['choice', [
+      { t: 'Attendre la naissance. Il y a une vie après cette nuit.', go: 'ch39b' },
+      { t: '« Je reste. Mais je te regarde. Chaque jour. »', flag: { lien: 2 }, end: 'deux_verres' },
+      { t: 'Envoyer le dossier. Le faire tomber. Partir avec ce qui reste.', flag: { lucidite: 2 }, end: 'porte_ouverte' },
+      { t: 'Lui prendre tout. Argent, dossier, conglomérat. Et qu\'il vive avec.', flag: { calcul: 2 }, end: 'le_prix' },
+      { t: 'Le laisser seul avec la vérité. Ton taxi attend en bas.', flag: { haine: 2 }, end: 'sans_visage' },
+      { t: '« Tu voulais une preuve. La voilà : je ne suis pas morte. »', flag: { preuve: 2 }, end: 'troisieme_nuit' },
+      { t: 'Retourner là-bas. Une dernière fois. Avec lui.', flag: { lien: 1, haine: 1 }, req: (f) => (f.lien || 0) >= 5 && (f.haine || 0) >= 4, end: 'mensonge' }
+    ]]
+  ]
+},
+
+{
+  id: 'ch39b', phase: 5, phaseName: 'La version blanche', title: 'Jour 53 — Le gaz',
   nodes: [
     ['bg', 'apartment'], ['gas'],
     ['A', "*Le chauffe-eau fait un bruit de gorge depuis trois jours. Naia le signale, il dit qu'il s'en occupe, et personne ne s'en occupe.*"],
@@ -403,7 +679,7 @@
 },
 
 {
-  id: 'ch39c', phase: 5, phaseName: 'La version blanche', title: 'Jour 50 — Le voisin du dessus',
+  id: 'ch39c', phase: 5, phaseName: 'La version blanche', title: 'Jour 54 — Le voisin du dessus',
   nodes: [
     ['bg', 'apartment'],
     ['A', "*Le lendemain, il apporte du pain, du café et une histoire. Il la raconte en rangeant la cuisine, comme un homme qui récite une leçon.*"],
@@ -447,7 +723,7 @@
 },
 
 {
-  id: 'ch39d', phase: 5, phaseName: 'La version blanche', title: 'Jour 52 — Le ventre',
+  id: 'ch39d', phase: 5, phaseName: 'La version blanche', title: 'Jour 56 — Le ventre',
   nodes: [
     ['bg', 'apartment'],
     ['pov', 'Lee Woo-jin'],
@@ -489,7 +765,7 @@
 },
 
 {
-  id: 'ch39e', phase: 5, phaseName: 'La version blanche', title: 'Jour 54 — Les cachets et le verre',
+  id: 'ch39e', phase: 5, phaseName: 'La version blanche', title: 'Jour 58 — Les cachets et le verre',
   nodes: [
     ['bg', 'apartment'], ['warm', true],
     ['A', "*Lee fait à manger. Il fait bien à manger, trop bien pour un homme qui vit avec trois cartons. Il coupe la viande en morceaux minuscules et il enlève les couteaux de la table avant qu'elle s'assoie.*"],
@@ -517,7 +793,8 @@
     ['N', 'Naia', "— Le trou, c'est pas du noir. C'est blanc. Une pièce blanche, avec une lumière au plafond."],
     ['A', "*Il s'arrête au milieu du geste, une assiette à la main.*"],
     ['W', 'Woo-jin', "— ...Vous rêvez de ça?"],
-    ['N', 'Naia', "— Je le rêve pas. Je m'en souviens."],
+    ['N', 'Naia', "— Je le rêve pas. Je le vois. C'est blanc, et ça sent le linge propre."],
+    ['A', "*Elle s'arrête. Elle ne sait pas d'où ça sort. Ce n'est pas un souvenir : c'est une image qui est là, comme une tache sur un mur blanc.*"],
     ['goto', 'apres'],
     ['label', 'verre'],
     ['N', 'Naia', "— Un verre. Un seul. J'ai vingt-deux ans, pas douze."],
@@ -536,7 +813,7 @@
 },
 
 {
-  id: 'ch39f', phase: 5, phaseName: 'La version blanche', title: 'Jour 56 — Le pain coupé',
+  id: 'ch39f', phase: 5, phaseName: 'La version blanche', title: 'Jour 60 — Le pain coupé',
   nodes: [
     ['bg', 'apartment'],
     ['pov', 'Lee Woo-jin'],
@@ -578,7 +855,7 @@
 },
 
 {
-  id: 'ch39g', phase: 5, phaseName: 'La version blanche', title: 'Jour 58 — Le miroir',
+  id: 'ch39g', phase: 5, phaseName: 'La version blanche', title: 'Jour 62 — Le miroir',
   nodes: [
     ['bg', 'apartment'], ['warm', true],
     ['A', "*Elle se réveille avant lui. La lumière est grise. Dans la salle de bain, elle enlève sa chemise pour prendre sa douche, et elle s'arrête.*"],
@@ -620,7 +897,7 @@
 },
 
 {
-  id: 'ch39h', phase: 5, phaseName: 'La version blanche', title: 'Jour 60 — La buanderie',
+  id: 'ch39h', phase: 5, phaseName: 'La version blanche', title: 'Jour 64 — La buanderie',
   nodes: [
     ['bg', 'apartment'], ['warm', true],
     ['A', "*L'immeuble a une buanderie au sous-sol. Elle descend avec un panier et une boîte de lessive, et il descend derrière elle, sans raison.*"],
@@ -666,7 +943,7 @@
 },
 
 {
-  id: 'ch39i', phase: 5, phaseName: 'La version blanche', title: 'Jour 62 — Celle qui reste',
+  id: 'ch39i', phase: 5, phaseName: 'La version blanche', title: 'Jour 66 — Celle qui reste',
   nodes: [
     ['bg', 'apartment'], ['warm', true],
     ['A', "*Elle pleure à trois heures du matin, sans bruit, dans la cuisine. C'est la première fois qu'elle pleure depuis le gaz, et elle pleure de choses très concrètes : un ventre qu'elle ne comprend pas, une date qui n'existe pas, un père qui n'a pas de visage.*"],
@@ -706,7 +983,7 @@
 },
 
 {
-  id: 'ch39j', phase: 5, phaseName: 'La version blanche', title: 'Jour 64 — Ce qu\'il ne dit pas',
+  id: 'ch39j', phase: 5, phaseName: 'La version blanche', title: 'Jour 68 — Ce qu\'il ne dit pas',
   nodes: [
     ['bg', 'apartment'],
     ['pov', 'Lee Woo-jin'],
@@ -744,46 +1021,52 @@
 },
 
 {
-  id: 'ch39k', phase: 5, phaseName: 'La version blanche', title: 'Jour 66 — Les notes',
+  id: 'ch39k', phase: 5, phaseName: 'La version blanche', title: 'Jour 70 — Les notes',
   nodes: [
     ['bg', 'apartment'], ['warm', true],
     ['A', "*Elle cherche un livre pour s'occuper les mains. Sur l'étagère, un roman espagnol de poche, usé, avec un prénom au crayon. Elle l'ouvre. Entre les pages, il y a des feuilles pliées.*"],
-    ['A', "*L'écriture est la sienne. Plus serrée, plus dure. En haut de la première feuille : « page 201. Un versement par mois. Une fondation au nom de Lee Yuna. »*"],
+    ['A', "*L'écriture est la sienne. Plus serrée, plus dure. En haut de la première feuille : « page 201. Un versement par mois. Une fondation au nom de Lee Yuna. » Elle lit la phrase trois fois et elle ne comprend rien.*"],
     ['N', 'Naia', "— ...Quoi?"],
-    ['A', "*La deuxième feuille : « Il te garde au sous-sol. Ne crois pas ses histoires. Il compte tes pas. »*"],
-    ['A', "*La troisième : « Si tu oublies, relis ça. Tu as oublié une fois. Tu as oublié une fois. »*"],
-    ['A', "*Elle s'assoit par terre. Le ventre pèse. Les feuilles tremblent dans sa main. Et le trou blanc s'ouvre d'un coup : la chambre, la grille, le gaz, le calendrier, les deux verres, la voix.*"],
-    ['A', "*Tout revient en même temps, sans ordre, comme une pièce qu'on rallume. Elle se souvient de son visage derrière la porte. Elle se souvient du voisin qui n'est pas un voisin.*"],
-    ['N', 'Naia', "— ...Lee Woo-jin."],
-    ['A', "*Dans la cuisine, il s'arrête. Il a entendu son nom, et ce nom n'existe pas dans la version blanche.*"],
+    ['A', "*La deuxième feuille : « Il te garde au sous-sol. Ne crois pas ses histoires. Il compte tes pas. » Elle regarde autour d'elle : le canapé, la cuisine, la fenêtre. Il n'y a pas de sous-sol.*"],
+    ['A', "*La troisième : « Si tu oublies, relis ça. Tu as oublié une fois. Tu as oublié une fois. » La phrase est écrite deux fois, avec la même main, et la même main tremble à la fin.*"],
+    ['A', "*Elle s'assoit par terre. Le ventre pèse. Les feuilles tremblent entre ses doigts. Elle attend que quelque chose revienne, une image, un bruit, une odeur. Rien ne vient. Le blanc reste blanc.*"],
+    ['N', 'Naia', "— ...C'est moi qui ai écrit ça?"],
+    ['A', "*Elle reconnaît les lettres. Elle ne reconnaît pas les mots. C'est comme lire une lettre d'une femme qui porte son nom et qui a vécu sa vie sans elle.*"],
+    ['A', "*Elle compte les dates sur la première feuille. Elles ne correspondent à rien. Il y a des mois entiers qui manquent, et personne ne les lui a volés cette fois : ils n'ont jamais été là.*"],
+    ['A', "*Alors la peur arrive, et ce n'est pas la peur du gaz. C'est une peur plus froide : quelqu'un a écrit ces pages avec sa main, dans son appartement, et elle ne peut pas expliquer quand.*"],
+    ['A', "*Dans la cuisine, il s'arrête de remuer la casserole. Il a entendu le silence, et le silence n'existe pas dans cette maison.*"],
+    ['W', 'Woo-jin', "— Ça va?"],
     ['choice', [
-      { t: 'L\'appeler et tout dire. Le confronter maintenant.', flag: { preuve: 2, haine: 2, notes_appel: 1 }, to: 'appeler' },
-      { t: 'Cacher les feuilles et faire semblant. Savoir avant d\'agir.', flag: { calcul: 3, notes_cacher: 1 }, to: 'cacher' },
-      { t: 'Sortir. Maintenant. Les feuilles dans la poche, le ventre et rien d\'autre.', flag: { choix_vie: 2, notes_sortir: 1 }, to: 'sortir' }
+      { t: 'Lui montrer les feuilles. Voir son visage quand il les lira.', flag: { preuve: 2, lucidite: 1, notes_montrees: 1 }, to: 'montrer' },
+      { t: 'Cacher les feuilles dans le livre. Ne rien dire, et observer.', flag: { calcul: 3, notes_cacher: 1 }, to: 'cacher' },
+      { t: 'Sortir avec le livre. Marcher. Réfléchir loin de lui.', flag: { choix_vie: 2, notes_sortir: 1 }, to: 'sortir' }
     ]],
-    ['label', 'appeler'],
-    ['N', 'Naia', "— Woo-jin. Viens ici."],
-    ['A', "*Il entre. Il voit les feuilles. Il ne fait pas semblant de ne pas comprendre.*"],
-    ['W', 'Woo-jin', "— ...Tu te souviens."],
-    ['N', 'Naia', "— J'ai lu mes propres notes. C'est mieux qu'un médecin."],
-    ['W', 'Woo-jin', "— Je peux tout expliquer."],
-    ['N', 'Naia', "— Non. Tu peux tout avouer. C'est différent."],
+    ['label', 'montrer'],
+    ['N', 'Naia', "— J'ai trouvé ça dans le livre. C'est mon écriture. Je me souviens pas de l'avoir écrit."],
+    ['A', "*Il prend les feuilles. Il les lit lentement, une main à plat sur la table. Son visage ne change pas, et c'est ça qui fait peur : un homme qui découvre une chose ne fait pas ce visage-là. Un homme qui la reconnaît, si.*"],
+    ['W', 'Woo-jin', "— C'est rien. Tu écrivais beaucoup, avant."],
+    ['N', 'Naia', "— Avant quoi?"],
+    ['A', "*Il ne répond pas. Il plie les feuilles, les remet dans le livre, et il pose le livre en haut de l'étagère, hors de sa portée.*"],
+    ['W', 'Woo-jin', "— Avant le gaz."],
     ['goto', 'apres'],
     ['label', 'cacher'],
-    ['A', "*Elle plie les feuilles, les remet dans le livre, et pose le livre sur ses genoux. Dans la cuisine, il attend.*"],
+    ['A', "*Elle plie les feuilles, les glisse dans le livre et pose le livre sur ses genoux. Dans la cuisine, il attend.*"],
     ['N', 'Naia', "— Rien. J'ai lu un mot. C'est tout."],
-    ['A', "*Il la croit. Il ne devrait pas. Elle le regarde préparer le dîner, et elle compte ses gestes, comme lui.*"],
+    ['A', "*Il la croit, ou il fait semblant. Elle le regarde préparer le dîner, et elle compte ses gestes, comme lui compte les siens.*"],
     ['goto', 'apres'],
     ['label', 'sortir'],
     ['A', "*Elle prend son manteau, ses chaussures, le livre. Il la voit à la porte et il ne l'arrête pas. Il dit seulement :*"],
     ['W', 'Woo-jin', "— Tu as de l'argent?"],
     ['N', 'Naia', "— Non."],
     ['W', 'Woo-jin', "— Prends l'enveloppe. Sur le meuble."],
-    ['A', "*Elle la prend. Elle sort. Dans l'escalier, elle s'assoit sur une marche et elle pleure, les feuilles sur les genoux.*"],
+    ['A', "*Elle la prend. Elle sort. Dans l'escalier, elle s'assoit sur une marche et elle relit les feuilles. Elle ne pleure pas. Elle essaie de se souvenir, et le blanc ne répond pas.*"],
     ['goto', 'apres'],
     ['label', 'apres'],
-    ['A', "*Le soir, elle se regarde dans le miroir. Le ventre. Le visage. Le trou refermé. Elle ne dit rien de plus à voix haute, mais elle a décidé une chose : elle ne lui dira pas tout ce qu'elle sait.*"],
-    ['flag', 'memoire_revenue', 5]
+    ['A', "*Le soir, elle se regarde dans le miroir. Le ventre. Le visage. Les feuilles. Elle ne sait pas ce qui est vrai, et c'est pire que de savoir.*"],
+    ['N', 'Naia', "— Si je l'ai écrit, c'est que je le savais. Alors je le saurai encore."],
+    ['A', "*Elle ne dit rien à voix haute. Elle décide seulement de ne plus croire un homme qui répond trop vite.*"],
+    ['flag', 'notes_doute', 5],
+    ['jump', 'ch46b']
   ]
 }
 

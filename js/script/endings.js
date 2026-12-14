@@ -22,7 +22,7 @@ window.ENDINGS = {
   sans_visage: {
     tag: 'Fin — L\'inconnu',
     title: 'Sans visage',
-    text: "Elle n'a jamais vu le visage de l'autre homme. Pas cette nuit-là, sous le gaz, quand une main froide a remonté le drap. Elle part sans un mot, avec l'enfant, et ce visage reste une voix, une blouse, une sacoche. Yuna ne la retient pas. Sept ans après, à Bilbao, un téléphone sonne. Elle reconnaît le silence avant la voix. Elle raccroche. L'enfant porte le nom de sa mère, et le père n'aura jamais ni visage ni nom."
+    text: "Elle part sans un mot, avec sa valise et l'argent de l'enveloppe. Elle ne sait pas encore ce qu'elle fuit : un homme qui l'a aimée deux mois, ou l'autre, celui de la chambre blanche, dont elle n'a jamais vu le visage. Elle croit qu'il y en a deux. Il n'y en a jamais eu qu'un. Yuna ne la retient pas. Sept ans après, à Bilbao, un téléphone sonne. Elle reconnaît le silence avant la voix. Elle raccroche. L'enfant porte le nom de sa mère, et le père n'aura jamais ni visage ni nom."
   },
 
   troisieme_nuit: {
