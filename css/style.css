@@ -227,3 +227,24 @@ h1 span{display:block;color:var(--amber);font-style:italic}
   color:rgba(233,228,217,.72);font-style:italic;
 }
 #ending-epilogue.on{display:block}
+
+/* Portraits — bustes peints, cadrés haut, dégagés de la boîte de dialogue */
+.sprite{
+  left:50%; right:auto; bottom:24vh; height:74%;
+  aspect-ratio:880 / 1184;
+  transform:translateX(-50%);
+  background-position:top center;
+  -webkit-mask-image:none; mask-image:none;
+  filter:brightness(.95) saturate(.82) contrast(1.04)
+    drop-shadow(0 18px 40px rgba(0,0,0,.55));
+}
+.sprite.right{ left:50%; right:auto; transform:translateX(-50%); }
+@media (max-width:760px){
+  .sprite{ bottom:33vh; height:64%; }
+}
+@media (max-height:520px){
+  .sprite{ bottom:20vh; height:70%; }
+}
+@media (max-width:760px){
+  .sprite{ bottom:20vh; height:70%; }
+}
