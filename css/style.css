@@ -116,6 +116,8 @@ h1 span{display:block;color:var(--amber);font-style:italic}
   min-height:5.4em;
 }
 #text .act{display:block;font-style:italic;color:#b9c3cc;margin:.55rem 0;font-size:.97em}
+#text .note{font-style:italic;color:#8f9aa6}
+#text .said{font-style:normal;color:#eee9df}
 #next{position:absolute;right:1.2rem;bottom:.8rem;color:var(--amber);font-size:.8rem;opacity:0;animation:bob 1.5s infinite}
 #next.on{opacity:.8}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
@@ -169,6 +171,7 @@ h1 span{display:block;color:var(--amber);font-style:italic}
 .log-line{padding:.55rem 0;border-bottom:1px solid rgba(233,228,217,.07);font-size:.95rem;line-height:1.6}
 .log-line b{font-family:var(--sans);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--amber);display:block;margin-bottom:.2rem}
 .log-line em{color:#b9c3cc}
+.log-line em.note{font-style:italic;color:#8f9aa6}
 .row{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem 0;border-bottom:1px solid rgba(233,228,217,.07);font-family:var(--sans);font-size:.8rem;letter-spacing:.05em}
 .row input[type=range]{width:180px;accent-color:var(--amber)}
 

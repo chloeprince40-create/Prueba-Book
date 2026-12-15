@@ -145,27 +145,79 @@
   }
 
   /* ---------- texte ---------- */
+  /* Les notes de jeu sont écrites *entre astérisques* dans les données.
+     Elles ne doivent jamais atteindre l'écran : on découpe la ligne en
+     segments (note en italique pâle, réplique droite) sans les astérisques. */
+  function segments(text, act) {
+    if (act) return [{ t: text.replace(/\*/g, ''), cls: 'act' }];
+    const m = /^\s*\*([^*]+)\*\s*(?:—|-)\s*([\s\S]*)$/.exec(text);
+    if (m) {
+      return [
+        { t: m[1], cls: 'note' },
+        { t: ' — ' + m[2].replace(/\*/g, ''), cls: 'said' }
+      ];
+    }
+    return [{ t: text.replace(/\*/g, ''), cls: '' }];
+  }
+
+  /* Remplit un élément avec un texte à marqueurs : *...* devient <em>,
+     les astérisques disparaissent. Sert au Journal et aux fins. */
+  function appendMarked(el, text, emCls) {
+    const rx = /\*([^*]+)\*/g;
+    let last = 0;
+    let m;
+    while ((m = rx.exec(text))) {
+      if (m.index > last) el.appendChild(document.createTextNode(text.slice(last, m.index)));
+      const e = document.createElement('em');
+      if (emCls) e.className = emCls;
+      e.textContent = m[1];
+      el.appendChild(e);
+      last = rx.lastIndex;
+    }
+    const tail = text.slice(last).replace(/\*/g, '');
+    if (tail) el.appendChild(document.createTextNode(tail));
+  }
+  function fillMarked(el, text, emCls) {
+    el.innerHTML = '';
+    appendMarked(el, text || '', emCls);
+  }
+
   function typeLine(text, act, done) {
     S.fullText = text;
     const el = $('#text');
     el.innerHTML = '';
-    const span = document.createElement('span');
-    if (act) span.className = 'act';
-    el.appendChild(span);
+    const segs = segments(text, act);
+    const spans = segs.map((s) => {
+      const sp = document.createElement('span');
+      if (s.cls) sp.className = s.cls;
+      el.appendChild(sp);
+      return { sp, txt: s.t };
+    });
+    const plain = segs.map((s) => s.t).join('');
     S.typing = true;
     $('#next').classList.remove('on');
     let i = 0;
+    const paint = () => {
+      let left = i;
+      spans.forEach((x) => {
+        const n = Math.max(0, Math.min(x.txt.length, left));
+        x.sp.textContent = x.txt.slice(0, n);
+        left -= n;
+      });
+    };
+    const paintAll = () => { i = plain.length; paint(); };
+    S.paintAll = paintAll;
     const step = () => {
-      if (!S.typing) { span.textContent = text; return; }
+      if (!S.typing) { paintAll(); return; }
       i += S.skip ? 6 : 1;
-      span.textContent = text.slice(0, i);
-      if (i < text.length) {
+      paint();
+      if (i < plain.length) {
         S.timer = setTimeout(step, S.speed);
       } else {
         S.typing = false;
         $('#next').classList.add('on');
         if (done) done();
-        if (S.auto) S.timer = setTimeout(advance, S.autoDelay + text.length * 14);
+        if (S.auto) S.timer = setTimeout(advance, S.autoDelay + plain.length * 14);
       }
     };
     step();
@@ -175,8 +227,7 @@
     if (!S.typing) return false;
     S.typing = false;
     clearTimeout(S.timer);
-    const el = $('#text').firstChild;
-    if (el) el.textContent = S.fullText || el.textContent;
+    if (S.paintAll) S.paintAll();
     $('#next').classList.add('on');
     return true;
   }
@@ -324,11 +375,11 @@
     screen('ending');
     $('#ending-tag').textContent = e.tag || 'Fin';
     $('#ending-title').textContent = e.title;
-    $('#ending-text').textContent = e.text;
+    fillMarked($('#ending-text'), e.text);
     const epi = window.EPILOGUES && window.EPILOGUES[id];
     const ep = epi ? epi(S.flags || {}) : '';
     const epEl = $('#ending-epilogue');
-    epEl.textContent = ep;
+    fillMarked(epEl, ep);
     epEl.classList.toggle('on', !!ep);
     S.running = false;
     clearTimeout(S.timer);
@@ -389,7 +440,20 @@
     S.log.slice(-80).reverse().forEach((l) => {
       const d = document.createElement('div');
       d.className = 'log-line';
-      d.innerHTML = (l.who ? `<b>${l.who}</b>` : '') + (l.txt.startsWith('*') ? `<em>${l.txt}</em>` : l.txt);
+      if (l.who) {
+        const b = document.createElement('b');
+        b.textContent = l.who;
+        d.appendChild(b);
+      }
+      if (!l.who) {
+        const em = document.createElement('em');
+        appendMarked(em, l.txt);
+        d.appendChild(em);
+      } else if (l.who === '→') {
+        appendMarked(d, l.txt);
+      } else {
+        appendMarked(d, l.txt, 'note');
+      }
       body.appendChild(d);
     });
   }
@@ -421,7 +485,19 @@
       const d = document.createElement('div');
       d.className = 'log-line';
       const got = prog.endings.includes(id);
-      d.innerHTML = got ? `<b>${ENDINGS[id].title}</b>${ENDINGS[id].text}` : `<b>— verrouillée —</b><em>Cette fin n'a pas encore été atteinte.</em>`;
+      if (got) {
+        const b = document.createElement('b');
+        b.textContent = ENDINGS[id].title;
+        d.appendChild(b);
+        appendMarked(d, ENDINGS[id].text);
+      } else {
+        const b = document.createElement('b');
+        b.textContent = '— verrouillée —';
+        const em = document.createElement('em');
+        em.textContent = "Cette fin n'a pas encore été atteinte.";
+        d.appendChild(b);
+        d.appendChild(em);
+      }
       body.appendChild(d);
     });
   }
