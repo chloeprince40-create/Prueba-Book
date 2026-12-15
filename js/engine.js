@@ -447,7 +447,7 @@
       }
       if (!l.who) {
         const em = document.createElement('em');
-        appendMarked(em, l.txt);
+        appendMarked(em, l.txt.replace(/^\s*\*([\s\S]*)\*\s*$/, '$1'));
         d.appendChild(em);
       } else if (l.who === '→') {
         appendMarked(d, l.txt);
