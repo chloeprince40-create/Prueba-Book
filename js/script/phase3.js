@@ -393,7 +393,7 @@
   id: 'ch31', phase: 3, phaseName: 'La libération', title: 'Jour 40 — Le bord',
   nodes: [
     ['bg', 'apartment'],
-    ['A', "*L'hiver arrive. L'argent finit. À l'agence, la directrice parle d'un « problème de références ».*"],
+    ['A', "*Le froid durcit. L'argent finit. À l'agence, la directrice parle d'un « problème de références ».*"],
     ['A', "*Naia rentre à pied sous le givre. Elle s'assoit par terre et regarde la bouteille d'eau sur la table.*"],
     ['N', 'Naia', "— Une mère qui me croit folle. Un rapport à mon nom. Un homme que je peux pas décrire à un juge."],
     ['A', "*Elle ne bouge pas. Trois heures. Le téléphone sonne deux fois. Elle ne répond pas.*"],

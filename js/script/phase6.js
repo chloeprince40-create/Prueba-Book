@@ -190,7 +190,7 @@
     ['A', "*Puis les jours doux, et c'est pire. Le pain coupé. Le livre posé sur le lit. Une couverture sur ses jambes. Un homme qui lui lit à voix basse et qui s'arrête quand elle s'endort.*"],
     ['N', 'Naia', "— ...Pourquoi tu étais gentil?"],
     ['A', "*Elle ne parle à personne. Elle le dit au mur, et le mur est blanc, et c'est la même couleur.*"],
-    ['A', "*Enfin la nuit du gaz. Elle sent encore l'odeur sucrée. Elle se souvient du robinet qu'elle a ouvert, de l'eau, de la chute. Elle se souvient d'un homme qui la portait et qui répétait : « respire, respire ». Elle se souvient de son visage au-dessus du sien. C'était le sien.*"],
+    ['A', "*Enfin la nuit du gaz. Elle sent encore l'odeur sucrée. Elle se souvient du robinet qu'elle a ouvert, de l'eau, de la chute. Elle se souvient d'une voix à la grille qui répétait : « respire, respire ». Elle se souvient qu'il n'y avait personne dans la pièce. La voix, c'était la sienne.*"],
     ['A', "*Et elle se souvient que ce n'était pas la première fois. C'était lui, chaque fois. Il n'y a jamais eu d'autre homme. Il n'y a jamais eu de blouse, ni de sacoche, ni de médecin dans l'escalier.*"],
     ['N', 'Naia', "— ...C'était un viol. Et c'était lui."],
     ['A', "*Le mot reste dans le couloir. Il est exact, et il ne résout rien. Elle le dit encore une fois, plus bas, pour l'entendre dans sa propre voix.*"],
@@ -316,7 +316,7 @@
     ['W', 'Woo-jin', "— Je vérifie qu'il respire."],
     ['N', 'Naia', "— Il respire."],
     ['W', 'Woo-jin', "— Oui. Je vérifie quand même."],
-    ['A', "*Elle regarde la scène plus longtemps qu'elle ne le devrait. Un homme de trente-huit ans compte les respirations d'un bébé de deux mois, et il les compte comme il comptait les tasses.*"],
+    ['A', "*Elle regarde la scène plus longtemps qu'elle ne le devrait. Un homme de trente-huit ans compte les respirations d'un bébé d'un mois, et il les compte comme il comptait les tasses.*"],
     ['A', "*Depuis la naissance, les souvenirs reviennent par morceaux : l'odeur du linge propre, une voix basse dans l'escalier, une main froide sur son avant-bras. Elle les écrit dans un carnet, à côté des comptes du foyer. Elle n'a plus besoin de chercher ce que ces lignes ont en commun : il le lui a dit lui-même, dans la chambre blanche. Ce qui reste à faire, c'est de mettre des dates.*"],
     ['N', 'Naia', "— Combien de fois par nuit?"],
     ['W', 'Woo-jin', "— ...Six. Sept."],
@@ -554,7 +554,7 @@
 },
 
 {
-  id: 'ch53', phase: 6, phaseName: 'Page 202', title: 'Jour 210 — La sortie',
+  id: 'ch53', phase: 6, phaseName: 'Page 202', title: 'Jour 329 — La sortie',
   nodes: [
     ['bg', 'apartment'],
     ['A', "*Elle prépare la sortie comme elle préparait les comptes : en silence, avec des colonnes. Le bébé a six semaines. Elle a trois mois de temps.*"],
