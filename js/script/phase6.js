@@ -139,6 +139,9 @@
     ['A', "*Dans le couloir, Woo-jin voit le carnet sur le lit. Il lit par-dessus l'épaule de l'infirmière et il reconnaît les mots. Il pense : elle commence. Il pense aussi : j'ai cinq mois d'avance, et pas une seule bonne idée. Ses doigts se referment sur sa tasse de café froid.*"],
     ['pov', null],
     ['A', "*Le matin, il lui apporte un thé et il fait semblant de ne pas regarder le carnet. La tasse est brûlante, le sachet encore dedans. Elle fait semblant de ne pas voir qu'il regarde.*"],
+    ['N', 'Naia', "*sans lever les yeux du carnet, la voix basse* — Tu peux regarder. Je l'ai écrit pour ça."],
+    ['W', 'Woo-jin', "*la main qui s'arrête sur la table, la voix rauque* — ...Je sais.", 'soft'],
+    ['A', "*Il ne regarde pas. Il boit son café froid, et le silence entre eux tient comme un fil.*"],
     ['meter', 1]
   ]
 },
@@ -222,6 +225,9 @@
     ['goto', 'apres'],
     ['label', 'apres'],
     ['A', "*Le matin, Woo-jin prépare le biberon. Il le fait bien : l'eau, la poudre, le poignet pour la température, une goutte sur l'intérieur du bras. Un père. Ou un homme qui a appris un geste pour rester.*"],
+    ['N', 'Naia', "*debout dans l'embrasure, la voix basse* — Tu tiens bien le biberon."],
+    ['W', 'Woo-jin', "*sans se retourner, la voix rauque* — Je regarde ce que tu fais.", 'soft'],
+    ['A', "*Elle ne répond pas. Elle regarde ses mains sur le biberon, et elle se dit qu'un homme qui apprend à tenir un bébé apprend aussi à rester.*"],
     ['meter', 4]
   ]
 },
@@ -722,6 +728,7 @@
     ['goto', 'apres'],
     ['label', 'apres'],
     ['A', "*Le soir, elle couche Tae et elle s'assoit à la table avec le cahier. La lampe est basse, la maison silencieuse. Elle n'a plus peur de lui. Elle a peur de ce qu'elle va devoir faire, et c'est différent.*"],
+    ['N', 'Naia', "*le stylo au-dessus de la page, la voix basse* — Clara. Je m'appelle Clara. Et demain, je décide.*"],
     ['flag', 'nouveau_nom', 4]
   ]
 },
