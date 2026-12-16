@@ -122,10 +122,11 @@ the hair, face, silver earring and red dress stay the same.
 
 **Anchor.** A Korean woman of twenty-two, small and slender with soft rounded shoulders. A soft heart-shaped face, round cheeks, a small nose, large light-brown eyes with a gentle, open look, soft full lips. Loose light-brown hair in a soft shoulder-length cut with a light fringe, a little wavy at the ends. Very pale creamy skin. A small freckle on the left cheek. Default outfit: a soft cream knit cardigan over a white collar. Younger, softer, paler than Seo-yeon, warm and a little shy.
 
-**Story facts.** Named in the author's cast list. Younger, softer and paler counterpart to Seo-yeon. Her only scene so far is the visit in chapter `ch14` (phase 1), where she is calm and cold.
+**Story facts.** Named in the author's cast list. Younger, softer and paler counterpart to Seo-yeon. Her only scene so far is the visit in chapter `ch14` (phase 1), where she is calm and cold; the cold expression is used there.
 
 **Expressions (live portraits, 880 × 1184):**
 - neutral — `assets/char/seoah.png`
+- cold / distant — `assets/char/seoah_cold.png`
 - bright smile — `assets/char/seoah_smile.png`
 - sad / tears — `assets/char/seoah_sad.png`
 - afraid — `assets/char/seoah_afraid.png`

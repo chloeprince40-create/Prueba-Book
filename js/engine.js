@@ -42,6 +42,7 @@
     seoyeon_cold: 'assets/char/seoyeon_cold.png',
     seoyeon_worried: 'assets/char/seoyeon_worried.png',
     seoah: 'assets/char/seoah.png',
+    seoah_cold: 'assets/char/seoah_cold.png',
     seoah_smile: 'assets/char/seoah_smile.png',
     seoah_sad: 'assets/char/seoah_sad.png',
     seoah_afraid: 'assets/char/seoah_afraid.png',
