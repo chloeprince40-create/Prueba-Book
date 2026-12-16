@@ -95,7 +95,7 @@ the hair, face, suit and tie stay the same.
 
 ## Seo-yeon (main cast)
 
-**Anchor.** A Korean woman of thirty, tall and slender with a long neck and narrow shoulders. A cool oval face, high cheekbones, a pointed chin, thin straight brows, dark almond eyes with a cool, appraising look, lips closed in a fine line. Glossy jet-black hair, straight and sharp, cut to the collarbone or pinned back. Porcelain pale skin. A slim silver earring. Default outfit: a deep red fitted dress, or a dark open coat over it. Elegant, cold, refined, expensive.
+**Anchor.** A Korean woman of thirty, tall and slender with a long neck and narrow shoulders. A cool oval face, high cheekbones, a pointed chin, thin straight brows, brown almond eyes with a cool, appraising look, lips closed in a fine line. Glossy jet-black hair, straight and sharp, cut to the collarbone or pinned back. Porcelain pale skin. A slim silver earring. Default outfit: a deep red fitted dress, or a dark open coat over it. Elegant, cold, refined, expensive.
 
 **Story facts.** Engaged to the Lee family before Naia; was kept in the room and let out. Wore a red dress and a wood-smoke perfume. Later in a plain grey pull, with no dress and no perfume.
 
@@ -105,7 +105,7 @@ the hair, face, suit and tie stay the same.
 - cold / distant — `assets/char/seoyeon_cold.png`
 - worried / hurt — `assets/char/seoyeon_worried.png`
 
-Every expression uses the locked neutral portrait as its only image reference. Only the expression changes;
+All four expressions share the same dark brown eyes. Every expression uses the locked neutral portrait as its only image reference. Only the expression changes;
 the hair, face, silver earring and red dress stay the same.
 
 **Palette.**
