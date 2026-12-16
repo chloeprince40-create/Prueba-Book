@@ -1,7 +1,8 @@
 /* Moteur du roman visuel — La Chambre Blanche
    Node format (arrays):
    ["bg","room"]           fond
-   ["spr","woojin"]        sprite gauche ("woojin" | "naia" | null)
+   ["spr","woojin"]        portrait affiché ("woojin" | "father" | "seoyeon" | "seoah" | null)
+   Naia est le point de vue : elle n'est jamais montrée en portrait. Toute clé "naia" efface le portrait.
    ["cg","chain"]          illustration plein cadre
    ["gas"]                 flash de gazage
    ["W","Woo-jin","— ..."] réplique PNJ
@@ -27,8 +28,6 @@
     woojin_suit: 'assets/char/woojin.png',
     woojin_tux: 'assets/char/woojin.png',
     woojin_close: 'assets/char/woojin_close.png',
-    naia: 'assets/char/naia.png',
-    naia_close: 'assets/char/naia_close.png',
     father: 'assets/char/father.png',
     seoyeon: 'assets/char/seoyeon.png',
     seoah: 'assets/char/seoah.png'
@@ -127,14 +126,15 @@
   function setSprite(key) {
     const el = $('#sprite-left');
     const elR = $('#sprite-right');
-    if (key === 'naia' || key === 'naia_close') { clearSprites(); return; }
+    // Naia est la narratrice : jamais de portrait pour elle.
+    if (!key || key === 'naia' || key === 'naia_close' || key === 'naia_r' || key === 'naia_close_r') { clearSprites(); return; }
     if (S.spNow === key) return;
-    S.spNow = key;
-    el.classList.remove('on'); elR.classList.remove('on');
-    if (!key) return;
     const target = key.endsWith('_r') ? elR : el;
     const k = key.endsWith('_r') ? key.slice(0, -2) : key;
-    target.style.backgroundImage = `url("${SPR[k] || SPR.woojin}")`;
+    if (!SPR[k]) { clearSprites(); return; }
+    S.spNow = key;
+    el.classList.remove('on'); elR.classList.remove('on');
+    target.style.backgroundImage = `url("${SPR[k]}")`;
     target.classList.add('webtoon');
     setTimeout(() => target.classList.add('on'), 30);
   }
@@ -268,7 +268,10 @@
       if (k === 'W' || k === 'N') {
         const who = n[1];
         const txt = n[2];
-        if (n[3]) setSprite(n[3]);
+        if (who === 'Naia') {
+          // Naia parle en tant que point de vue : aucun portrait à l'écran.
+          clearSprites();
+        } else if (n[3]) setSprite(n[3]);
         else if (c.phase >= 2) {
           const base = SPR_NAME[who];
           const cur = S.spNow || '';

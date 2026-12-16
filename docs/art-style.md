@@ -32,6 +32,19 @@ text, letters, signature, logo, watermark, frame, border, panel, comic panels, c
 multiple people, busy background, scenery, harsh lighting, heavy shadows, cross-hatching, gritty texture,
 cartoon mascot, chibi, exaggerated anime mouth, big shiny eyes, grinning, old, child, androgynous.
 
+## Locked faces (approved by the author)
+
+- **Woo-jin = candidate B.** `assets/candidates/woojin-B.png` is the canonical face and colour reference.
+  Front-facing, dark tousled hair with a soft fringe, narrow dark eyes, pale cool skin, tiny mole under
+  the left eye, black turtleneck. Live portrait: `assets/char/woojin.png`. The close variant
+  `assets/char/woojin_close.png` keeps the same face with a colder, more intense expression.
+  This portrait is the style anchor for the rest of the cast.
+- **The father**, **Seo-yeon** and **Seo-Ah** are locked to `assets/char/father.png`,
+  `assets/char/seoyeon.png` and `assets/char/seoah.png`. Each one was made with the locked Woo-jin B
+  as its only image reference, plus the character's anchor text and this style lock.
+- **Naia is the point of view.** She is never shown painted: no portrait, no sprite, no candidate.
+  Her entry in `docs/characters.md` is text only. The game never displays a Naia portrait.
+
 ## Workflow
 
 1. One approved portrait per character is kept in `assets/char/` as the face lock.
@@ -40,3 +53,5 @@ cartoon mascot, chibi, exaggerated anime mouth, big shiny eyes, grinning, old, c
 3. Never generate a face from a photo or from an old sprite. Never edit a face with a filter.
 4. A candidate that looks generic, stiff, plastic or ugly is rejected, not kept.
 5. Before a new face is approved by the author, the live sprite stays as it is.
+6. Old live sprites are kept in `assets/char/_backup_<date>/`; the previous room image is kept in
+   `assets/bg/_backup_<date>/`.

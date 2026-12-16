@@ -4,12 +4,15 @@ Text basis: `js/script/phase1.js` to `phase6.js` and `endings.js`, plus the auth
 Each anchor below is 50+ words. Use the anchor together with the style lock in `docs/art-style.md`.
 All characters must look handsome or beautiful, and clearly different from each other in silhouette and hair.
 
-Main cast (sprites): Naia, Woo-jin, Lee father, Seo-yeon, Seo-Ah.
-Text-only for now: M. Han, Yuna, Ji-eun, Carmen, Lucía, Hana, Tae.
+Main cast (portraits): Woo-jin, Lee father, Seo-yeon, Seo-Ah.
+Text only, never painted: Naia (the point of view) and M. Han, Yuna, Ji-eun, Carmen, Lucía, Hana, Tae.
 
 ---
 
-## Naia (main cast)
+## Naia (point of view — text only, never painted)
+
+**No portrait.** Naia is the player character and the point of view. She is never shown painted:
+no sprite, no close-up, no candidate, no image in the game or on any page. This entry stays text only.
 
 **Anchor.** A Spanish woman of twenty-four, medium height, slim and a little worn by the years, standing straight with her chin level. Warm sun-touched skin, a soft oval face with full lips and something stubborn set in the jaw. Long dark chestnut-brown hair in loose waves, grown untidy and falling over one shoulder. Warm brown eyes, straight brows. A small beauty mark beside the right corner of her mouth. Default outfit: a loose grey knit sweatshirt, soft worn cotton. Calm, guarded, quietly defiant look.
 
@@ -25,7 +28,15 @@ Text-only for now: M. Han, Yuna, Ji-eun, Carmen, Lucía, Hana, Tae.
 
 ---
 
-## Lee Woo-jin (main cast, lead)
+## Lee Woo-jin (main cast, lead — face locked: candidate B)
+
+**Canonical face (locked).** Candidate B: `assets/candidates/woojin-B.png`. Live portraits:
+`assets/char/woojin.png` (calm) and `assets/char/woojin_close.png` (colder, narrowed eyes).
+Front-facing, dark near-black tousled hair with a soft fringe over the forehead, narrow dark eyes,
+pale cool skin, tiny mole under the left eye, black turtleneck. These are the canonical colours:
+hair `#16171b` (mid `#24262c`, light `#3a3d45`), eyes `#25211f` (highlight `#4a403a`),
+skin `#dcc7b6` (shadow `#b59e8d`, light `#f2e2d4`), turtleneck `#15161a`, coat `#23262c`.
+This portrait is the style anchor for every other character.
 
 **Anchor.** A tall Korean man of thirty, slim and broad in the shoulders, perfectly upright. A lean sharp jaw, a long straight nose, a small mouth held tight. Pale cool skin. Dark near-black hair, tousled and soft, falling in loose strands over the forehead and around the ears. Dark eyes, narrow and deep, with a cold, restrained gaze. A tiny mole under the left eye. Default outfit: a black turtleneck, or a dark wool coat over black. Handsome, cold, composed, barely holding something in.
 
@@ -43,7 +54,12 @@ Text-only for now: M. Han, Yuna, Ji-eun, Carmen, Lucía, Hana, Tae.
 
 ## Lee father (main cast)
 
-**Anchor.** A Korean man of about sixty-five, tall and heavy-set with a straight back and broad chest. An older, harder version of his son: the same long sharp jaw and straight nose, thicker and set in stone, with deep lines around the mouth. Short steel-grey hair, neatly combed back. Dark, flat, exact eyes under strong brows. Weathered pale skin, a faint grey shadow on the jaw. Default outfit: a dark charcoal three-piece suit, white shirt, dark tie. Cold, composed, imposing, never soft.
+**Canonical face (locked).** `assets/char/father.png`. Made from Woo-jin B as the only reference:
+the same long sharp jaw, the same narrow dark eye shape, older, heavier-set and colder, deep lines
+around the mouth, short swept-back dark hair with steel-grey at the temples, weathered pale skin,
+charcoal three-piece suit, white shirt, dark tie.
+
+**Anchor.** A Korean man of about sixty-five, tall and heavy-set with a straight back and broad chest. An older, harder version of his son: the same long sharp jaw and straight nose, thicker and set in stone, with deep lines around the mouth. Short swept-back dark hair with steel-grey at the temples (nearly steel-grey all over). Dark, flat, exact eyes under strong brows. Weathered pale skin, a faint grey shadow on the jaw. Default outfit: a dark charcoal three-piece suit, white shirt, dark tie. Cold, composed, imposing, never soft.
 
 **Story facts.** Head of the Lee group. Sent M. Han to guard the room, paid for Seo-yeon's engagement, sees Naia as an intruder. Must still read as Woo-jin's father.
 
