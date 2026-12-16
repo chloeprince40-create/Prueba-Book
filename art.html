@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>La Chambre Blanche — Choix des visages</title>
+<link rel="stylesheet" href="css/style.css" />
+<style>
+  body{overflow:auto;background:#050607}
+  .wrap{padding:2.2rem clamp(.9rem,4vw,2.4rem) 4rem;max-width:1120px;margin:0 auto}
+  .head{max-width:62ch;margin:0 auto 2.2rem;text-align:center}
+  .head .kicker{margin-bottom:.7rem}
+  .head h2{font-weight:400;font-size:clamp(1.5rem,4vw,2.3rem);letter-spacing:.03em}
+  .head p{margin-top:.8rem;color:var(--muted);font-size:.92rem;line-height:1.6}
+  .char{margin:0 auto 2.6rem}
+  .char h3{font-weight:400;font-size:1.15rem;letter-spacing:.08em;color:var(--amber);text-transform:uppercase;margin:0 0 .7rem}
+  .row{display:grid;grid-template-columns:repeat(4,1fr);gap:.55rem}
+  .card{border:1px solid var(--line);background:#0b0d10;overflow:hidden}
+  .card img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:#b9bcc0}
+  .card .cap{display:flex;align-items:baseline;justify-content:center;gap:.45rem;padding:.55rem .3rem;border-top:1px solid var(--line)}
+  .card .who{font-size:.78rem;color:var(--muted);letter-spacing:.04em}
+  .card .let{font-family:var(--serif,serif);font-size:1.05rem;letter-spacing:.08em;color:var(--bone)}
+  .note{max-width:62ch;margin:0 auto;color:var(--muted);font-size:.85rem;line-height:1.6;text-align:center}
+  .back{display:block;width:max-content;margin:2.4rem auto 0;text-decoration:none;color:var(--bone)}
+  @media (max-width:420px){
+    .row{gap:.35rem}
+    .card .cap{padding:.4rem .1rem;gap:.25rem}
+    .card .who{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <p class="kicker">La Chambre Blanche</p>
+    <h2>Choisir les visages</h2>
+    <p>Huit propositions originales, dessinées à partir de nos propres descriptions. Dites-moi une lettre pour Woo-jin et une lettre pour Naia.</p>
+  </div>
+
+  <section class="char">
+    <h3>Woo-jin</h3>
+    <div class="row">
+      <div class="card"><img src="assets/candidates/woojin-A.png" alt="Woo-jin, candidat A" loading="lazy" /><div class="cap"><span class="who">Woo-jin</span><span class="let">A</span></div></div>
+      <div class="card"><img src="assets/candidates/woojin-B.png" alt="Woo-jin, candidat B" loading="lazy" /><div class="cap"><span class="who">Woo-jin</span><span class="let">B</span></div></div>
+      <div class="card"><img src="assets/candidates/woojin-C.png" alt="Woo-jin, candidat C" loading="lazy" /><div class="cap"><span class="who">Woo-jin</span><span class="let">C</span></div></div>
+      <div class="card"><img src="assets/candidates/woojin-D.png" alt="Woo-jin, candidat D" loading="lazy" /><div class="cap"><span class="who">Woo-jin</span><span class="let">D</span></div></div>
+    </div>
+  </section>
+
+  <section class="char">
+    <h3>Naia</h3>
+    <div class="row">
+      <div class="card"><img src="assets/candidates/naia-A.png" alt="Naia, candidate A" loading="lazy" /><div class="cap"><span class="who">Naia</span><span class="let">A</span></div></div>
+      <div class="card"><img src="assets/candidates/naia-B.png" alt="Naia, candidate B" loading="lazy" /><div class="cap"><span class="who">Naia</span><span class="let">B</span></div></div>
+      <div class="card"><img src="assets/candidates/naia-C.png" alt="Naia, candidate C" loading="lazy" /><div class="cap"><span class="who">Naia</span><span class="let">C</span></div></div>
+      <div class="card"><img src="assets/candidates/naia-D.png" alt="Naia, candidate D" loading="lazy" /><div class="cap"><span class="who">Naia</span><span class="let">D</span></div></div>
+    </div>
+  </section>
+
+  <p class="note">Designs originaux. Aucune photo n'est utilisée. Le jeu reste inchangé pour l'instant.</p>
+
+  <a class="back" href="index.html"><button>Retour au roman</button></a>
+</div>
+</body>
+</html>

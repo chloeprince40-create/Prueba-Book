@@ -45,6 +45,8 @@ h1 span{display:block;color:var(--amber);font-style:italic}
 .sub{color:var(--muted);max-width:34ch;font-size:1rem;line-height:1.6}
 .title-menu{margin-top:1.6rem;display:flex;flex-direction:column;gap:.55rem;width:min(320px,80vw)}
 .title-menu button{padding:.85rem}
+.title-menu a.menu-link{display:block;padding:.85rem;text-align:center;text-decoration:none;font-family:var(--sans);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--bone);border:1px solid var(--line);background:transparent;transition:.25s;backdrop-filter:blur(6px)}
+.title-menu a.menu-link:hover{background:rgba(233,228,217,.08);border-color:rgba(233,228,217,.4)}
 .warn{position:absolute;bottom:1.4rem;font-family:var(--sans);font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(143,154,166,.6)}
 
 /* ---------- JEU ---------- */
