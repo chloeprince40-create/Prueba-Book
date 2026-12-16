@@ -42,9 +42,9 @@ This portrait is the style anchor for every other character.
 **Expressions (live portraits, 880 × 1184):**
 - neutral — `assets/char/woojin.png`
 - cold / angry — `assets/char/woojin_close.png` (narrowed eyes, hard face)
-- soft / tender — `assets/char/woojin_soft.png` (the rare almost-smile for the confession and the quiet moments with Tae)
-- broken / vulnerable — `assets/char/woojin_broken.png` (eyes lowered, mouth tight, when the truth comes out)
-- fear / panic — `assets/char/woojin_fear.png` (wide eyes, when he is cornered)
+- soft / tender — `assets/char/woojin_soft.png` (a small one-corner smirk, half-lidded eyes, for the confession and the quiet moments with Tae)
+- broken / vulnerable — `assets/char/woojin_broken.png` (eyes lowered, brows gently drawn, mouth tight, when the truth comes out)
+- fear / panic — `assets/char/woojin_fear.png` (eyes a little wider, brows tense, mouth set tight, when he is cornered)
 
 Every expression uses the locked neutral portrait as its only image reference. Only the expression changes;
 the hair, hairline, face shape, jaw, nose, eyes, eyebrows, skin, mole and black turtleneck stay the same.
