@@ -256,3 +256,23 @@ h1 span{display:block;color:var(--amber);font-style:italic}
   .sprite{ bottom:20vh; height:64%; }
 }
 
+
+/* ---------- FULL-BODY cutouts ---------- */
+.sprite, .sprite.webtoon {
+  left: 50% !important; right: auto !important; bottom: 0 !important;
+  height: 72vh !important;
+  aspect-ratio: 900 / 1600;
+  transform: translateX(-50%) !important;
+  background-position: center bottom !important;
+  -webkit-mask-image: none !important; mask-image: none !important;
+  border: 0 !important; box-shadow: none !important;
+  filter: brightness(.96) saturate(.88) contrast(1.04)
+    drop-shadow(0 14px 36px rgba(0,0,0,.55));
+}
+.sprite.right { left: 50% !important; right: auto !important; transform: translateX(-50%) !important; }
+@media (max-width: 760px) {
+  .sprite, .sprite.webtoon { height: 66vh !important; }
+}
+@media (max-height: 520px) {
+  .sprite, .sprite.webtoon { height: 60vh !important; }
+}

@@ -26,27 +26,27 @@
   const BG = (k) => `assets/bg/${k}.jpg`;
   const CG = (k) => `assets/cg/${k}.jpg`;
   const SPR = {
-    woojin: 'assets/char/woojin.png',
-    woojin_suit: 'assets/char/woojin.png',
-    woojin_tux: 'assets/char/woojin.png',
-    woojin_close: 'assets/char/woojin_close.png',
-    woojin_soft: 'assets/char/woojin_soft.png',
-    woojin_broken: 'assets/char/woojin_broken.png',
-    woojin_fear: 'assets/char/woojin_fear.png',
-    father: 'assets/char/father.png',
-    father_stern: 'assets/char/father_stern.png',
-    father_smile: 'assets/char/father_smile.png',
-    father_angry: 'assets/char/father_angry.png',
-    seoyeon: 'assets/char/seoyeon.png',
-    seoyeon_smile: 'assets/char/seoyeon_smile.png',
-    seoyeon_cold: 'assets/char/seoyeon_cold.png',
-    seoyeon_worried: 'assets/char/seoyeon_worried.png',
-    seoah: 'assets/char/seoah.png',
-    seoah_cold: 'assets/char/seoah_cold.png',
-    seoah_smile: 'assets/char/seoah_smile.png',
-    seoah_sad: 'assets/char/seoah_sad.png',
-    seoah_afraid: 'assets/char/seoah_afraid.png',
-    seoah_angry: 'assets/char/seoah_angry.png'
+    woojin: 'assets/char/woojin_full.png',
+    woojin_suit: 'assets/char/woojin_full.png',
+    woojin_tux: 'assets/char/woojin_full.png',
+    woojin_close: 'assets/char/woojin_close_full.png',
+    woojin_soft: 'assets/char/woojin_soft_full.png',
+    woojin_broken: 'assets/char/woojin_broken_full.png',
+    woojin_fear: 'assets/char/woojin_fear_full.png',
+    father: 'assets/char/father_full.png',
+    father_stern: 'assets/char/father_stern_full.png',
+    father_smile: 'assets/char/father_smile_full.png',
+    father_angry: 'assets/char/father_angry_full.png',
+    seoyeon: 'assets/char/seoyeon_full.png',
+    seoyeon_smile: 'assets/char/seoyeon_smile_full.png',
+    seoyeon_cold: 'assets/char/seoyeon_cold_full.png',
+    seoyeon_worried: 'assets/char/seoyeon_worried_full.png',
+    seoah: 'assets/char/seoah_full.png',
+    seoah_cold: 'assets/char/seoah_cold_full.png',
+    seoah_smile: 'assets/char/seoah_smile_full.png',
+    seoah_sad: 'assets/char/seoah_sad_full.png',
+    seoah_afraid: 'assets/char/seoah_afraid_full.png',
+    seoah_angry: 'assets/char/seoah_angry_full.png'
   };
   // un personnage nommé montre son sprite (à partir de la phase 2, quand le visage est connu)
   const SPR_NAME = {
