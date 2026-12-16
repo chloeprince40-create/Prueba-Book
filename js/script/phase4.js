@@ -894,7 +894,7 @@
     ['goto', 'apres'],
     ['label', 'date'],
     ['N', 'Naia', "*la voix dure, à travers la porte* — On est quel jour? La vraie date."],
-    ['A', "*Il la donne. Elle la répète. Elle ne la reconnaît pas. Il y a deux ans et demi de trop entre ce jour et la dernière date qu'elle se rappelle.*"],
+    ['A', "*Il la donne. Elle la répète. Elle ne la reconnaît pas. Il y a cinq ans de trop entre ce jour et la dernière date qu'elle se rappelle.*"],
     ['N', 'Naia', "*un temps, puis très basse* — Vous mentez."],
     ['W', 'Woo-jin', "*sans une hésitation, la voix trop calme* — Non. Le gaz, ça fait ça.", 'close'],
     ['goto', 'apres'],
