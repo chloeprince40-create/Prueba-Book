@@ -13,6 +13,7 @@ Text only, never painted: Naia (the point of view) and M. Han, Yuna, Ji-eun, Car
 
 **No portrait.** Naia is the player character and the point of view. She is never shown painted:
 no sprite, no close-up, no candidate, no image in the game or on any page. This entry stays text only.
+**Expressions:** none. She has no portrait and no expression set.
 
 **Anchor.** A Spanish woman of twenty-four, medium height, slim and a little worn by the years, standing straight with her chin level. Warm sun-touched skin, a soft oval face with full lips and something stubborn set in the jaw. Long dark chestnut-brown hair in loose waves, grown untidy and falling over one shoulder. Warm brown eyes, straight brows. A small beauty mark beside the right corner of her mouth. Default outfit: a loose grey knit sweatshirt, soft worn cotton. Calm, guarded, quietly defiant look.
 
@@ -37,6 +38,16 @@ pale cool skin, tiny mole under the left eye, black turtleneck. These are the ca
 hair `#16171b` (mid `#24262c`, light `#3a3d45`), eyes `#25211f` (highlight `#4a403a`),
 skin `#dcc7b6` (shadow `#b59e8d`, light `#f2e2d4`), turtleneck `#15161a`, coat `#23262c`.
 This portrait is the style anchor for every other character.
+
+**Expressions (live portraits, 880 × 1184):**
+- neutral — `assets/char/woojin.png`
+- cold / angry — `assets/char/woojin_close.png` (narrowed eyes, hard face)
+- soft / tender — `assets/char/woojin_soft.png` (the rare almost-smile for the confession and the quiet moments with Tae)
+- broken / vulnerable — `assets/char/woojin_broken.png` (eyes lowered, mouth tight, when the truth comes out)
+- fear / panic — `assets/char/woojin_fear.png` (wide eyes, when he is cornered)
+
+Every expression uses the locked neutral portrait as its only image reference. Only the expression changes;
+the hair, hairline, face shape, jaw, nose, eyes, eyebrows, skin, mole and black turtleneck stay the same.
 
 **Anchor.** A tall Korean man of thirty, slim and broad in the shoulders, perfectly upright. A lean sharp jaw, a long straight nose, a small mouth held tight. Pale cool skin. Dark near-black hair, tousled and soft, falling in loose strands over the forehead and around the ears. Dark eyes, narrow and deep, with a cold, restrained gaze. A tiny mole under the left eye. Default outfit: a black turtleneck, or a dark wool coat over black. Handsome, cold, composed, barely holding something in.
 
@@ -63,6 +74,15 @@ charcoal three-piece suit, white shirt, dark tie.
 
 **Story facts.** Head of the Lee group. Sent M. Han to guard the room, paid for Seo-yeon's engagement, sees Naia as an intruder. Must still read as Woo-jin's father.
 
+**Expressions (live portraits, 880 × 1184):**
+- neutral — `assets/char/father.png`
+- stern / disgusted — `assets/char/father_stern.png`
+- cold thin smile — `assets/char/father_smile.png`
+- angry — `assets/char/father_angry.png`
+
+Every expression uses the locked neutral portrait as its only image reference. Only the expression changes;
+the hair, face, suit and tie stay the same.
+
 **Palette.**
 - Hair: `#8a8d92` (light `#aeb2b8`, dark `#6a6d72`)
 - Eyes: `#2f2a28` (highlight `#554d49`)
@@ -79,6 +99,15 @@ charcoal three-piece suit, white shirt, dark tie.
 
 **Story facts.** Engaged to the Lee family before Naia; was kept in the room and let out. Wore a red dress and a wood-smoke perfume. Later in a plain grey pull, with no dress and no perfume.
 
+**Expressions (live portraits, 880 × 1184):**
+- neutral — `assets/char/seoyeon.png`
+- soft smile — `assets/char/seoyeon_smile.png`
+- cold / distant — `assets/char/seoyeon_cold.png`
+- worried / hurt — `assets/char/seoyeon_worried.png`
+
+Every expression uses the locked neutral portrait as its only image reference. Only the expression changes;
+the hair, face, silver earring and red dress stay the same.
+
 **Palette.**
 - Hair: `#191618` (light `#343032`)
 - Eyes: `#332a27` (highlight `#5a4a42`)
@@ -93,7 +122,17 @@ charcoal three-piece suit, white shirt, dark tie.
 
 **Anchor.** A Korean woman of twenty-two, small and slender with soft rounded shoulders. A soft heart-shaped face, round cheeks, a small nose, large light-brown eyes with a gentle, open look, soft full lips. Loose light-brown hair in a soft shoulder-length cut with a light fringe, a little wavy at the ends. Very pale creamy skin. A small freckle on the left cheek. Default outfit: a soft cream knit cardigan over a white collar. Younger, softer, paler than Seo-yeon, warm and a little shy.
 
-**Story facts.** Named in the author's cast list. Younger, softer and paler counterpart to Seo-yeon. Physical bible only for now; not yet in a scene.
+**Story facts.** Named in the author's cast list. Younger, softer and paler counterpart to Seo-yeon. Her only scene so far is the visit in chapter `ch14` (phase 1), where she is calm and cold.
+
+**Expressions (live portraits, 880 × 1184):**
+- neutral — `assets/char/seoah.png`
+- bright smile — `assets/char/seoah_smile.png`
+- sad / tears — `assets/char/seoah_sad.png`
+- afraid — `assets/char/seoah_afraid.png`
+- angry — `assets/char/seoah_angry.png`
+
+Every expression uses the locked neutral portrait as its only image reference. Only the expression changes;
+the hair, face, freckles, cardigan and white collar stay the same.
 
 **Palette.**
 - Hair: `#5c4336` (light `#82624e`, dark `#3f2d25`)

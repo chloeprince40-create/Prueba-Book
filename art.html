@@ -4,19 +4,22 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>La Chambre Blanche — Les visages</title>
-<link rel="stylesheet" href="css/style.css?v=23" />
+<link rel="stylesheet" href="css/style.css?v=24" />
 <style>
   body{overflow:auto;background:#050607}
-  .wrap{padding:2.2rem clamp(.9rem,4vw,2.4rem) 4rem;max-width:1120px;margin:0 auto}
+  .wrap{padding:2.2rem clamp(.9rem,4vw,2.4rem) 4rem;max-width:1160px;margin:0 auto}
   .head{max-width:62ch;margin:0 auto 2.2rem;text-align:center}
   .head .kicker{margin-bottom:.7rem}
   .head h2{font-weight:400;font-size:clamp(1.5rem,4vw,2.3rem);letter-spacing:.03em}
   .head p{margin-top:.8rem;color:var(--muted);font-size:.92rem;line-height:1.6}
-  .char{margin:0 auto 2.2rem;max-width:560px}
-  .char h3{font-weight:400;font-size:1.15rem;letter-spacing:.08em;color:var(--amber);text-transform:uppercase;margin:0 0 .7rem;text-align:center}
-  .card{border:1px solid var(--line);background:#0b0d10;overflow:hidden;max-width:340px;margin:0 auto}
-  .card img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:#b9bcc0}
-  .char p{margin-top:.6rem;color:var(--muted);font-size:.85rem;line-height:1.6;text-align:center}
+  .char{margin:0 auto 2.6rem;max-width:980px}
+  .char h3{font-weight:400;font-size:1.15rem;letter-spacing:.08em;color:var(--amber);text-transform:uppercase;margin:0 0 .8rem;text-align:center}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.9rem}
+  .grid figure{border:1px solid var(--line);background:#0b0d10;overflow:hidden;margin:0}
+  .grid img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:#b9bcc0}
+  .grid figcaption{padding:.55rem .3rem .65rem;text-align:center;font-size:.8rem;line-height:1.4;color:var(--bone)}
+  .grid figcaption small{display:block;color:var(--muted);font-family:var(--sans);font-size:.6rem;letter-spacing:.05em;margin-top:.2rem;word-break:break-all}
+  .char p{margin-top:.7rem;color:var(--muted);font-size:.85rem;line-height:1.6;text-align:center}
   .note{max-width:62ch;margin:0 auto;color:var(--muted);font-size:.85rem;line-height:1.6;text-align:center}
   .back{display:block;width:max-content;margin:2.4rem auto 0;text-decoration:none;color:var(--bone)}
 </style>
@@ -26,31 +29,53 @@
   <div class="head">
     <p class="kicker">La Chambre Blanche</p>
     <h2>Les visages</h2>
-    <p>Les portraits originaux du roman, dessinés dans le même style. Naia est le point de vue : elle n'est jamais montrée.</p>
+    <p>Les portraits originaux du roman, dessinés dans le même style. Chaque expression garde le même visage que le portrait neutre. Naia est le point de vue : elle n'est jamais montrée.</p>
   </div>
 
   <section class="char">
     <h3>Woo-jin</h3>
-    <div class="card"><img src="assets/candidates/woojin-B.png" alt="Woo-jin" /></div>
-    <p>Visage retenu : candidat B. Calme et froid, cheveux sombres, col roulé noir.</p>
+    <div class="grid">
+      <figure><img src="assets/char/woojin.png" alt="Woo-jin, neutre" /><figcaption>Neutre<small>woojin.png</small></figcaption></figure>
+      <figure><img src="assets/char/woojin_close.png" alt="Woo-jin, froid et en colère" loading="lazy" /><figcaption>Froid / colère<small>woojin_close.png</small></figcaption></figure>
+      <figure><img src="assets/char/woojin_soft.png" alt="Woo-jin, doux et tendre" loading="lazy" /><figcaption>Doux / tendre<small>woojin_soft.png</small></figcaption></figure>
+      <figure><img src="assets/char/woojin_broken.png" alt="Woo-jin, brisé et vulnérable" loading="lazy" /><figcaption>Brisé / vulnérable<small>woojin_broken.png</small></figcaption></figure>
+      <figure><img src="assets/char/woojin_fear.png" alt="Woo-jin, peur et panique" loading="lazy" /><figcaption>Peur / panique<small>woojin_fear.png</small></figcaption></figure>
+    </div>
+    <p>Visage verrouillé : candidat B. Cheveux sombres, col roulé noir, grain de beauté sous l'œil gauche.</p>
   </section>
 
   <section class="char">
     <h3>Le père Lee</h3>
-    <div class="card"><img src="assets/char/father.png" alt="Le père de Woo-jin" loading="lazy" /></div>
+    <div class="grid">
+      <figure><img src="assets/char/father.png" alt="Le père Lee, neutre" loading="lazy" /><figcaption>Neutre<small>father.png</small></figcaption></figure>
+      <figure><img src="assets/char/father_stern.png" alt="Le père Lee, sévère et dégoûté" loading="lazy" /><figcaption>Sévère / dégoûté<small>father_stern.png</small></figcaption></figure>
+      <figure><img src="assets/char/father_smile.png" alt="Le père Lee, sourire froid" loading="lazy" /><figcaption>Sourire froid<small>father_smile.png</small></figcaption></figure>
+      <figure><img src="assets/char/father_angry.png" alt="Le père Lee, en colère" loading="lazy" /><figcaption>Colère<small>father_angry.png</small></figcaption></figure>
+    </div>
   </section>
 
   <section class="char">
     <h3>Seo-yeon</h3>
-    <div class="card"><img src="assets/char/seoyeon.png" alt="Seo-yeon" loading="lazy" /></div>
+    <div class="grid">
+      <figure><img src="assets/char/seoyeon.png" alt="Seo-yeon, neutre" loading="lazy" /><figcaption>Neutre<small>seoyeon.png</small></figcaption></figure>
+      <figure><img src="assets/char/seoyeon_smile.png" alt="Seo-yeon, sourire doux" loading="lazy" /><figcaption>Sourire doux<small>seoyeon_smile.png</small></figcaption></figure>
+      <figure><img src="assets/char/seoyeon_cold.png" alt="Seo-yeon, froide et distante" loading="lazy" /><figcaption>Froide / distante<small>seoyeon_cold.png</small></figcaption></figure>
+      <figure><img src="assets/char/seoyeon_worried.png" alt="Seo-yeon, inquiète et blessée" loading="lazy" /><figcaption>Inquiète / blessée<small>seoyeon_worried.png</small></figcaption></figure>
+    </div>
   </section>
 
   <section class="char">
     <h3>Seo-Ah</h3>
-    <div class="card"><img src="assets/char/seoah.png" alt="Seo-Ah" loading="lazy" /></div>
+    <div class="grid">
+      <figure><img src="assets/char/seoah.png" alt="Seo-Ah, neutre" loading="lazy" /><figcaption>Neutre<small>seoah.png</small></figcaption></figure>
+      <figure><img src="assets/char/seoah_smile.png" alt="Seo-Ah, grand sourire" loading="lazy" /><figcaption>Grand sourire<small>seoah_smile.png</small></figcaption></figure>
+      <figure><img src="assets/char/seoah_sad.png" alt="Seo-Ah, triste et en larmes" loading="lazy" /><figcaption>Triste / larmes<small>seoah_sad.png</small></figcaption></figure>
+      <figure><img src="assets/char/seoah_afraid.png" alt="Seo-Ah, effrayée" loading="lazy" /><figcaption>Effrayée<small>seoah_afraid.png</small></figcaption></figure>
+      <figure><img src="assets/char/seoah_angry.png" alt="Seo-Ah, en colère" loading="lazy" /><figcaption>Colère<small>seoah_angry.png</small></figcaption></figure>
+    </div>
   </section>
 
-  <p class="note">Naia, l'héroïne, est le point de vue du lecteur : elle n'a pas de portrait et n'apparaît jamais en peinture. Les textes gardent sa voix.</p>
+  <p class="note">Naia, l'héroïne, est le point de vue du lecteur : elle n'a pas de portrait et n'apparaît jamais en peinture. Aucune expression n'existe pour elle. Les textes gardent sa voix.</p>
 
   <a class="back" href="index.html"><button>Retour au roman</button></a>
 </div>

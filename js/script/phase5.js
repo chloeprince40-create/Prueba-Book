@@ -38,7 +38,7 @@
     ['label', 'apres'],
     ['A', "*Le soir, elle attend Woo-jin sur le palier. Il porte des courses. Il ne fait pas de bruit en montant, jamais.*"],
     ['N', 'Naia', "*la voix basse, les bras croisés* — L'inspectrice a trouvé le garagiste."],
-    ['W', 'Woo-jin', "*posant les sacs, sans se défendre* — Je sais."],
+    ['W', 'Woo-jin', "*posant les sacs, sans se défendre* — Je sais.", 'broken'],
     ['N', 'Naia', "*le regard droit dans le sien* — Tu restes le voisin jusqu'à quand?"],
     ['W', 'Woo-jin', "*très calme, les clés encore à la main* — Jusqu'à la naissance. Après, je m'en vais."],
     ['A', "*Elle ne répond pas. Il ne sait pas qu'elle doute de lui. Elle ne sait pas qu'il vient de lui promettre encore une chose pour la garder.*"],

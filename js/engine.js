@@ -5,8 +5,10 @@
    Naia est le point de vue : elle n'est jamais montrée en portrait. Toute clé "naia" efface le portrait.
    ["cg","chain"]          illustration plein cadre
    ["gas"]                 flash de gazage
-   ["W","Woo-jin","— ..."] réplique PNJ
-   ["N","Naia","— ..."]    réplique de Naia
+   ["W","Woo-jin","— ...","soft"] réplique PNJ ; 4e valeur facultative = expression du visage
+                           ("neutral" par défaut ; sinon "close", "soft", "broken", "fear",
+                           "stern", "smile", "angry", "cold", "worried", "sad", "afraid")
+   ["N","Naia","— ..."]    réplique de Naia (effacement du portrait)
    ["A","*action*"]        narration / action (italique)
    ["flag","lucidite",1]   drapeau
    ["choice",[{t,flag,go,end,req}]]
@@ -28,9 +30,22 @@
     woojin_suit: 'assets/char/woojin.png',
     woojin_tux: 'assets/char/woojin.png',
     woojin_close: 'assets/char/woojin_close.png',
+    woojin_soft: 'assets/char/woojin_soft.png',
+    woojin_broken: 'assets/char/woojin_broken.png',
+    woojin_fear: 'assets/char/woojin_fear.png',
     father: 'assets/char/father.png',
+    father_stern: 'assets/char/father_stern.png',
+    father_smile: 'assets/char/father_smile.png',
+    father_angry: 'assets/char/father_angry.png',
     seoyeon: 'assets/char/seoyeon.png',
-    seoah: 'assets/char/seoah.png'
+    seoyeon_smile: 'assets/char/seoyeon_smile.png',
+    seoyeon_cold: 'assets/char/seoyeon_cold.png',
+    seoyeon_worried: 'assets/char/seoyeon_worried.png',
+    seoah: 'assets/char/seoah.png',
+    seoah_smile: 'assets/char/seoah_smile.png',
+    seoah_sad: 'assets/char/seoah_sad.png',
+    seoah_afraid: 'assets/char/seoah_afraid.png',
+    seoah_angry: 'assets/char/seoah_angry.png'
   };
   // un personnage nommé montre son sprite (à partir de la phase 2, quand le visage est connu)
   const SPR_NAME = {
@@ -268,15 +283,24 @@
       if (k === 'W' || k === 'N') {
         const who = n[1];
         const txt = n[2];
+        const expr = n[3]; // expression facultative de la réplique
         if (who === 'Naia') {
           // Naia parle en tant que point de vue : aucun portrait à l'écran.
           clearSprites();
-        } else if (n[3]) setSprite(n[3]);
-        else if (c.phase >= 2) {
+        } else {
           const base = SPR_NAME[who];
-          const cur = S.spNow || '';
-          const same = base && (cur === base || cur.indexOf(base + '_') === 0);
-          if (base && !same) setSprite(base);
+          if (base) {
+            const cur = S.spNow || '';
+            const same = cur === base || cur.indexOf(base + '_') === 0;
+            if (expr) {
+              const suf = base + '_' + expr;
+              const key = expr === 'neutral' ? base : (SPR[expr] ? expr : (SPR[suf] ? suf : base));
+              setSprite(key);
+            } else if (c.phase >= 2 && !same) {
+              // sans expression : visage neutre ; une expression reste tant que le même personnage parle
+              setSprite(base);
+            }
+          } else if (expr) setSprite(expr);
         }
         const np = $('#nameplate');
         np.textContent = who;
