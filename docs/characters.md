@@ -7,7 +7,7 @@ All characters must look handsome or beautiful, and clearly different from each 
 Main cast (portraits): Woo-jin, Lee father, Seo-yeon, Seo-Ah.
 Text only, never painted: Naia (the point of view) and M. Han, Yuna, Ji-eun, Carmen, Lucía, Hana, Tae.
 
-Full-body cutouts: transparent PNGs at `assets/char/<name>_<expr>_full.png` (neutral: `<name>_full.png`), 900 × 1600, used by the engine in the story. Portrait busts stay in `assets/char/` for other screens. Each full-body cutout carries the exact approved bust face for that character and expression; only the expression changes between a character's cutouts, the body, pose and clothing stay identical.
+Full-body cutouts: transparent PNGs at `assets/char/<name>_<expr>_full.png` (neutral: `<name>_full.png`), 589 × 1844, used by the engine in the story. Portrait busts stay in `assets/char/` for other screens. Each full-body cutout carries the exact approved bust face for that character and expression; only the expression changes between a character's cutouts, the body, pose and clothing stay identical.
 
 ---
 
