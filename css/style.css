@@ -261,7 +261,7 @@ h1 span{display:block;color:var(--amber);font-style:italic}
 .sprite, .sprite.webtoon {
   left: 50% !important; right: auto !important; bottom: 0 !important;
   height: 80vh !important;
-  aspect-ratio: 589 / 1844;
+  aspect-ratio: 548 / 1836;
   transform: translateX(-50%) !important;
   background-position: center bottom !important;
   -webkit-mask-image: none !important; mask-image: none !important;
